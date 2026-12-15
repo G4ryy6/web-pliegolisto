@@ -190,6 +190,8 @@ textarea { min-height: 96px; resize: vertical; }
 .consent { display: flex; gap: 10px; align-items: flex-start; font-size: .85rem; color: var(--muted); font-weight: 400; }
 .consent input { width: 18px; height: 18px; margin-top: 3px; flex: none; accent-color: var(--green); }
 .consent a { color: var(--blue); }
+.legal-note { margin: 0; font-size: .74rem; line-height: 1.45; color: var(--muted); }
+.legal-note a { color: var(--blue); }
 .hp { position: absolute; left: -9999px; }
 .msg { grid-column: 1 / -1; padding: 14px 16px; border-radius: 12px; font-weight: 600; display: none; }
 .msg.ok { display: block; background: rgba(48,182,122,.1); border: 1px solid rgba(48,182,122,.35); color: #157347; }
