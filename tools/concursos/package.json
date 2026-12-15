@@ -1,0 +1,14 @@
+{
+  "name": "pliegolisto-concursos",
+  "private": true,
+  "type": "module",
+  "description": "Genera las páginas públicas de concursos de ayuntamientos de Castellón a partir del feed de la Plataforma de Contratación del Sector Público.",
+  "scripts": {
+    "actualizar": "node actualizar.js",
+    "generar": "node generar.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}
