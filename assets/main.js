@@ -1,7 +1,7 @@
 // PliegoListo: animaciones y envío del formulario (Web3Forms, sin servidor propio)
 const DESTINO = 'hola@pliegolisto.es';
 // Clave de Web3Forms (es pública por diseño: solo permite enviar a hola@pliegolisto.es).
-const WEB3FORMS_KEY = '';
+const WEB3FORMS_KEY = '24df0461-f2f0-4568-a542-40cf03568664';
 
 // Enlaces de pago de Stripe (Payment Links). Mientras estén vacíos, los botones
 // llevan al formulario. Pega aquí los enlaces https://buy.stripe.com/... cuando existan.
