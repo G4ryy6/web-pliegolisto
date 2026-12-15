@@ -80,3 +80,15 @@ form.addEventListener('submit', async (ev) => {
     btn.disabled = false; btn.textContent = 'Quiero mi informe gratis';
   }
 });
+
+// Escalonar la aparición de tarjetas hermanas
+document.querySelectorAll('.stats, .steps, .plans').forEach((g) => {
+  [...g.children].forEach((el, i) => el.style.setProperty('--d', `${i * 0.12}s`));
+});
+
+// Foco de luz que sigue al ratón en tarjetas
+document.querySelectorAll('.spot').forEach((el) => el.addEventListener('pointermove', (e) => {
+  const r = el.getBoundingClientRect();
+  el.style.setProperty('--mx', `${e.clientX - r.left}px`);
+  el.style.setProperty('--my', `${e.clientY - r.top}px`);
+}));
