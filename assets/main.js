@@ -4,11 +4,11 @@ const DESTINO = 'hola@pliegolisto.es';
 // Enlaces de pago de Stripe (Payment Links). Mientras estén vacíos, los botones
 // llevan al formulario. Pega aquí los enlaces https://buy.stripe.com/... cuando existan.
 const PAGOS = {
-  alertas: '',
-  pro: '',
+  alertas: 'https://buy.stripe.com/test_3cI4gya5T1YFexPgyK87K00',
+  pro: 'https://buy.stripe.com/test_4gMeVcguh7iZ61j5U687K01',
 };
 // Portal de clientes de Stripe (facturas, tarjeta y bajas): https://billing.stripe.com/p/login/...
-const PORTAL = '';
+const PORTAL = 'https://billing.stripe.com/p/login/test_3cI4gya5T1YFexPgyK87K00';
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
