@@ -1,0 +1,42 @@
+{
+ "municipios": {
+  "portell-de-morella": "Portell de Morella",
+  "calig": "Càlig",
+  "la-vall-duixo": "La Vall d'Uixó",
+  "borriana": "Borriana",
+  "vinaros": "Vinaròs",
+  "castellon-de-la-plana": "Castellón de la Plana",
+  "castellnovo": "Castellnovo",
+  "almenara": "Almenara",
+  "onda": "Onda",
+  "benicassim": "Benicàssim",
+  "santa-magdalena-de-pulpis": "Santa Magdalena de Pulpis",
+  "cabanes": "Cabanes",
+  "moncofa": "Moncofa",
+  "benicarlo": "Benicarló",
+  "almassora": "Almassora",
+  "peniscola": "Peñíscola",
+  "alquerias-del-nino-perdido": "Alquerías del Niño Perdido"
+ },
+ "sectores": {
+  "obras-y-construccion": true,
+  "ingenieria-y-arquitectura": true,
+  "informatica-y-telecomunicaciones": true,
+  "cultura-fiestas-y-deporte": true,
+  "educacion-y-servicios-sociales": true,
+  "limpieza": true,
+  "jardineria-y-parques": true,
+  "mobiliario-y-equipamiento": true,
+  "vehiculos-y-maquinaria": true,
+  "mantenimiento-e-instalaciones": true,
+  "residuos-y-medio-ambiente": true,
+  "consultoria-y-gestion": true,
+  "seguridad-y-vigilancia": true
+ },
+ "semanas": [
+  "2026-51",
+  "2026-50",
+  "2026-49",
+  "2026-48"
+ ]
+}
