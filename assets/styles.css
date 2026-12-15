@@ -309,3 +309,8 @@ section.mint { background: linear-gradient(135deg, #effaf4 0%, #eef5ff 100%); }
   .aurora i, .floaty, h1 em { animation: none !important; }
   .btn::after { display: none; }
 }
+
+/* Botón enviando: puntitos animados */
+.btn.loading { pointer-events: none; opacity: .85; }
+.btn.loading::before { content: ""; width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
