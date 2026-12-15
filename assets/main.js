@@ -1,6 +1,15 @@
 // PliegoListo: animaciones y envío del formulario (FormSubmit, sin servidor propio)
 const DESTINO = 'hola@pliegolisto.es';
 
+// Enlaces de pago de Stripe (Payment Links). Mientras estén vacíos, los botones
+// llevan al formulario. Pega aquí los enlaces https://buy.stripe.com/... cuando existan.
+const PAGOS = {
+  alertas: '',
+  pro: '',
+};
+// Portal de clientes de Stripe (facturas, tarjeta y bajas): https://billing.stripe.com/p/login/...
+const PORTAL = '';
+
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Aparecer al hacer scroll
@@ -15,6 +24,22 @@ document.querySelectorAll('[data-plan]').forEach((a) => a.addEventListener('clic
   const map = { 'Alertas': 'Plan Alertas', 'Pro': 'Plan Pro', 'Oferta preparada': 'Oferta preparada' };
   sel.value = map[a.dataset.plan] || 'Informe gratis';
 }));
+
+// Si hay enlace de pago, el botón del plan va directo a Stripe
+document.querySelectorAll('[data-pago]').forEach((a) => {
+  const url = PAGOS[a.dataset.pago];
+  if (!url) return;
+  const destino = new URL(url);
+  const c = new URLSearchParams(location.search).get('c');
+  if (c) destino.searchParams.set('client_reference_id', c.replace(/[^\w-]/g, '').slice(0, 200));
+  a.href = destino.href;
+  a.removeAttribute('data-plan');
+});
+document.querySelectorAll('[data-portal]').forEach((a) => {
+  if (!PORTAL) return;
+  a.href = PORTAL;
+  a.hidden = false;
+});
 
 // Código de la carta por URL: pliegolisto.es/?c=B12345678
 const codigo = new URLSearchParams(location.search).get('c');
