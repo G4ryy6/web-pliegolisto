@@ -7,7 +7,7 @@ Web estática de PliegoListo, publicada con GitHub Pages desde la rama `main` (c
 - `gracias.html`: página a la que vuelve el cliente tras pagar en Stripe (ponla como página de confirmación de los enlaces de pago: `https://pliegolisto.es/gracias.html`).
 - Cobro: pega los enlaces de pago de Stripe en `PAGOS` y el del portal de clientes en `PORTAL`, al principio de `assets/main.js`. Mientras estén vacíos, los botones de precios llevan al formulario.
 - `assets/`: estilos, script del formulario, logo y fuente Inter (licencia OFL, alojada aquí para no cargar nada de terceros).
-- El formulario se envía con [FormSubmit](https://formsubmit.co) a `hola@pliegolisto.es` (sin servidor propio). Para cambiar el destino, edita `DESTINO` en `assets/main.js`.
+- El formulario se envía con [Web3Forms](https://web3forms.com) a `hola@pliegolisto.es` (sin servidor propio). La clave va en `WEB3FORMS_KEY` de `assets/main.js`; el destino es el correo con el que se pidió la clave.
 - Una carta puede enlazar `https://pliegolisto.es/?c=CODIGO` y el código se rellena solo.
 
 Para verla en local: `python3 -m http.server` y abrir http://localhost:8000.
