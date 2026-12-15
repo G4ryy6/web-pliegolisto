@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pliegolisto.es/sitemap.xml
