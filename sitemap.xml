@@ -2,22 +2,64 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://pliegolisto.es/</loc><priority>1.0</priority></url>
   <url><loc>https://pliegolisto.es/concursos/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/albocasser/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/alcala-de-xivert/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/alcudia-de-veo/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/alfondeguilla/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/algimia-de-almonacid/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/almassora/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/almenara/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/alquerias-del-nino-perdido/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/ares-del-maestrat/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/artana/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/atzeneta-del-maestrat/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/azuebar/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/bejis/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/benassal/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/benicarlo/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/benicassim/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/betxi/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/borriana/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/borriol/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/cabanes/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/calig/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/castell-de-cabres/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/castellfort/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/castellnovo/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/castellon-de-la-plana/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/chilches-xilxes/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/costur/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/fanzara/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/gaibiel/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/herbes/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/jerica/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/lalcora/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/la-llosa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/la-salzadella/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/la-vall-duixo/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/les-alqueries/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/les-coves-de-vinroma/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/matet/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/moncofa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/nules/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/onda/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/oropesa-del-mar/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/palanques/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/peniscola/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/portell-de-morella/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/rossell/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/san-rafael-del-rio/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/sant-joan-de-moro/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/sant-jordi/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/sant-mateu/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/santa-magdalena-de-pulpis/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/segorbe/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/teresa/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/torreblanca/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/vall-dalba/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/vila-real/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/vilanova-dalcolea/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/municipio/villafranca-del-cid/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/municipio/vinaros/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/obras-y-construccion/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/limpieza/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -25,13 +67,16 @@
   <url><loc>https://pliegolisto.es/concursos/sector/jardineria-y-parques/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/ingenieria-y-arquitectura/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/mantenimiento-e-instalaciones/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/sector/alumbrado-y-energia/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/informatica-y-telecomunicaciones/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/vehiculos-y-maquinaria/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/cultura-fiestas-y-deporte/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/educacion-y-servicios-sociales/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/sector/alimentacion-y-restauracion/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/seguridad-y-vigilancia/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/consultoria-y-gestion/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/sector/mobiliario-y-equipamiento/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pliegolisto.es/concursos/sector/transporte/</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://pliegolisto.es/concursos/semana/2026-51/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://pliegolisto.es/concursos/semana/2026-50/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://pliegolisto.es/concursos/semana/2026-49/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

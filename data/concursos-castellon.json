@@ -1,5 +1,577 @@
 {
  "concursos": {
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632485": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632485",
+   "expediente": "2655/2024 L3",
+   "titulo": "Contrato derivado basado en los Acuerdo Marco para la prestación del suministro de energía eléctrica a Iberdrola Clientes SAU ( Lote nº 3 ) tramitada través de la Central de Contratación de la Diputación Provincial de Castellón",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zBKG0eoq%2BYxVYjgxA4nMUw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "09000000",
+    "09310000"
+   ],
+   "importeSinIva": 136363.64,
+   "estado": "RES",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T13:08:56.288+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632486": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632486",
+   "expediente": "2655/2024 L1",
+   "titulo": "Contrato de Suministro Energía Eléctrica basado en Acuerdo Marco de la Central de Compras de la Diputación de Castellón. Lote 1",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=itpeimw0S0E4NavIWzMcHA%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "importeSinIva": 484999.99,
+   "estado": "RES",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T13:05:47.053+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632488": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14632488",
+   "expediente": "2655/2024 L2",
+   "titulo": "Contrato derivado basado en los Acuerdo Marco para la prestación del suministro de energía eléctrica a Iberdrola Clientes SAU ( Lote nº 2 ) tramitada través de la Central de Contratación de la Diputación Provincial de Castellón",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BnV%2Bj5FwcVpxseVhcqrkhw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "importeSinIva": 1351239.67,
+   "estado": "RES",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T13:07:15.012+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14684638": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14684638",
+   "expediente": "2867/2023",
+   "titulo": "Acuerdo Marco del suministro de energía eléctrica 2024",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B%2FZb14d3zotQFSeKCRun4Q%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Torreblanca",
+   "municipio": "Torreblanca",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "estado": "RES",
+   "publicado": "2026-11-30",
+   "actualizado": "2026-11-30T09:28:00.162+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14692109": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14692109",
+   "expediente": "2252/2023 L2",
+   "titulo": "Suministro energía eléctrica Lote 2",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KHubxFxVSZWopEMYCmrbmw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Borriol",
+   "municipio": "Borriol",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "importeSinIva": 128617.06,
+   "estado": "RES",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T12:11:38.280+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14692169": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14692169",
+   "expediente": "2252/2023",
+   "titulo": "Suministro energía eléctrica Lote 1",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3Moxji8aWs07u6%2B%2FR7DUoA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Borriol",
+   "municipio": "Borriol",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "importeSinIva": 409523.64,
+   "estado": "RES",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T12:13:39.180+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15521559": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15521559",
+   "expediente": "C124/23G8254/23",
+   "titulo": "Suministro de energía eléctrica a los inmuebles e instalaciones municipales de Burriana, contrato derivado del Acuerdo Marco de la Central de Contratación de la Diputación de Castellón.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3Nfdie4YzxJ9Zh%2FyRJgM8w%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Suministros",
+   "cpv": [
+    "09310000"
+   ],
+   "importeSinIva": 578512.4,
+   "estado": "RES",
+   "publicado": "2026-11-09",
+   "actualizado": "2026-11-09T14:55:59.068+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507224": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507224",
+   "expediente": "2020/00003336K",
+   "titulo": "Concesión del servicio de abastecimiento de agua potable y saneamiento en el término municipal de Peñíscola",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ACArnLdUMxuopEMYCmrbmw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Peñíscola",
+   "municipio": "Peñíscola",
+   "tipo": "Concesión de servicios",
+   "cpv": [
+    "65130000",
+    "90480000",
+    "65111000",
+    "90470000",
+    "45232100",
+    "65500000",
+    "90410000",
+    "45232150",
+    "65100000",
+    "90400000",
+    "65000000",
+    "65110000",
+    "90491000"
+   ],
+   "importeSinIva": 60470100.66,
+   "plazo": {
+    "fecha": "2026-10-06",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2025-12-02",
+   "actualizado": "2026-11-30T10:57:10.520+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292291": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292291",
+   "expediente": "323/2026",
+   "titulo": "El objeto del contrato es el suministro, transporte, descarga, montaje e instalación de MOBILIARIO DESTINADO A DIFERENTES DEPENDENCIAS Y ESPACIOS MUNICIPALES DEL AYUNTAMIENTO DE AZUÉBAR, de acuerdo con el Pliego de Prescripciones Técnicas. Se divide en dos lotes: LOTE 1 Mobiliario general LOTE 2 Mobiliario infantil",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kCUOZ%2B7SIEXIGlsa0Wad%2Bw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Azuébar",
+   "municipio": "Azuébar",
+   "tipo": "Suministros",
+   "cpv": [
+    "39130000",
+    "39121200",
+    "39113000"
+   ],
+   "importeSinIva": 36192,
+   "plazo": {
+    "fecha": "2026-09-17",
+    "hora": "00:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-02",
+   "actualizado": "2026-12-01T13:52:29.782+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187",
+   "expediente": "222/2026",
+   "titulo": "Conservación, mantenimiento, limpieza y suministro de vegetales y materiales de los parques y jardines del término municipal de Moncofa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kVSoWerdn9wQyBAnWzHfCg%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Moncofa",
+   "municipio": "Moncofa",
+   "tipo": "Servicios",
+   "cpv": [
+    "77310000",
+    "77311000"
+   ],
+   "importeSinIva": 846516.51,
+   "plazo": {
+    "fecha": "2026-09-21",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-08-18",
+   "actualizado": "2026-12-03T09:45:07.994+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527",
+   "expediente": "25/2026",
+   "titulo": "Servicios para continuidad, soporte, mantenimiento, evolución tecnológica, migración a entorno cloud/SaaS y prestación de servicios asociados de las aplicaciones informáticas utilizadas para la gestión económico-financiera, presupuestaria, tributaria y recaudatoria del Ayunt. de Benicarló y del OACSE, así como para la gestión de recursos humanos, nómina y seguros sociales del Ayunt.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Wqx9Umgj3HLua%2Fi14w%2FPLA%3D%3D",
+   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
+   "municipio": "Benicarló",
+   "tipo": "Servicios",
+   "cpv": [
+    "72267000",
+    "72590000",
+    "48000000",
+    "72416000"
+   ],
+   "importeSinIva": 716672,
+   "plazo": {
+    "fecha": "2026-10-19",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-08-27",
+   "actualizado": "2026-11-10T13:50:16.780+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20377030": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20377030",
+   "expediente": "D212/2026/15",
+   "titulo": "Programa de mentoría para apoyar la creación de nuevos negocios y facilitar el relevo generacional en el comercio local",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T3GYkE4xlKykU02jNGj1Fw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "79000000",
+    "80000000",
+    "80500000"
+   ],
+   "importeSinIva": 142809.9,
+   "plazo": {
+    "fecha": "2026-09-22",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-07",
+   "actualizado": "2026-11-25T10:50:08.966+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416258": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416258",
+   "expediente": "18564/2026",
+   "titulo": "Suministro máquina limpia playa despedregadora (Remolque).",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LmKFYMIkR9zi0Kd8%2Brcp6w%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "42995200"
+   ],
+   "importeSinIva": 36363.64,
+   "plazo": {
+    "fecha": "2026-09-29",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-14",
+   "actualizado": "2026-11-10T13:56:41.028+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416281": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416281",
+   "expediente": "87832/2026",
+   "titulo": "Pólizas de seguro que cubren la responsabilidad civil/patrimonial, los riesgos de daos materiales, los vehículos, las obras de arte, los drones y la defensa jurídica del Ayuntamiento de Castellón de la Plana, dividido en lotes.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p5yqBBSGIbE2wEhQbcAqug%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "66516400",
+    "66516200",
+    "66513100",
+    "66514110",
+    "66515000"
+   ],
+   "importeSinIva": 641500,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-09-13",
+   "actualizado": "2026-12-03T14:19:28.329+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416544": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416544",
+   "expediente": "6234/2026",
+   "titulo": "Limpieza de solares urbanos públicos y privados en el municipio de Nules",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GBVIctiMcqOHCIsjvJ3rhQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Nules",
+   "municipio": "Nules",
+   "tipo": "Servicios",
+   "cpv": [
+    "90522400"
+   ],
+   "importeSinIva": 16528.93,
+   "plazo": {
+    "fecha": "2026-09-28",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-11",
+   "actualizado": "2026-12-02T15:22:37.195+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416634": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416634",
+   "expediente": "119/2026",
+   "titulo": "Contrato de servicios de seguridad y vigilancia privada en el Palau de la Festa, así como en exteriores e inmuebles distintos del Palau de la Festa (con y sin arma)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ebhOoeomt2IZDGvgaZEVxQ%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "79710000",
+    "79713000",
+    "79714000",
+    "98341140"
+   ],
+   "importeSinIva": 48896.6,
+   "plazo": {
+    "fecha": "2026-09-22",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-07",
+   "actualizado": "2026-12-10T08:26:25.948+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417895": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417895",
+   "expediente": "2369/2026",
+   "titulo": "Servicio de mantenimiento y reparación de los aparatos elevadores de las dependencias municipales del Ayuntamiento de Alcalà de Xivert",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kXVX%2FdrBZ5RVkTabT%2FRM8A%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "50750000"
+   ],
+   "importeSinIva": 14876.04,
+   "plazo": {
+    "fecha": "2026-09-23",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-09",
+   "actualizado": "2026-11-16T08:59:06.709+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426722": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426722",
+   "expediente": "2026/16056V",
+   "titulo": "Servicio del Centro de Día de menores de Inserción Sociolaboral Espardenyers del Ayuntamiento de Vila-real",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aMT18ROhkiCP66GS%2BONYvQ%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Servicios",
+   "cpv": [
+    "85312000"
+   ],
+   "importeSinIva": 272759.61,
+   "plazo": {
+    "fecha": "2026-10-05",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-15",
+   "actualizado": "2026-11-24T10:12:13.301+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426776": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426776",
+   "expediente": "D211/2026/2",
+   "titulo": "Construcción de 6 viviendas en la calle Portal de Valencia",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zMl1eLwc7n5t5r0ngvMetA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Obras",
+   "cpv": [
+    "45211000",
+    "45110000"
+   ],
+   "importeSinIva": 1200000,
+   "plazo": {
+    "fecha": "2026-10-05",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-15",
+   "actualizado": "2026-11-30T09:26:52.653+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427120": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427120",
+   "expediente": "D213/2026/5",
+   "titulo": "Suministro y colocación de 2 canastas en el Pabellón Deportivo",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IUSwx4Xee3HLIx6q1oPaMg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Suministros",
+   "cpv": [
+    "37410000"
+   ],
+   "importeSinIva": 22652.7,
+   "plazo": {
+    "fecha": "2026-09-29",
+    "hora": "14:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-15",
+   "actualizado": "2026-11-20T12:01:53.433+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427148": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427148",
+   "expediente": "E1/2026/2",
+   "titulo": "El objeto del contrato es la concesión demanial de uso privativo del Área de servicios de autocaravanas de Onda",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pJvLDCavtLuGCFcHcNGIlQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "55221000",
+    "98351000"
+   ],
+   "plazo": {
+    "fecha": "2026-09-30",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-15",
+   "actualizado": "2026-11-30T08:02:21.981+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693",
+   "expediente": "D212/2026/10",
+   "titulo": "Dirección de obra, dirección de instalaciones, dirección de ejecución material, coordinación de seguridad y salud y seguimiento de control de calidad y de las obras de Construcción de edificio de viviendas en la calle Portal de Valencia",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X4kxxjZvFRh%2BF6L2uCfUWg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "71240000",
+    "71317200",
+    "71247000"
+   ],
+   "importeSinIva": 51912.6,
+   "plazo": {
+    "fecha": "2026-10-01",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-16",
+   "actualizado": "2026-11-24T10:33:28.024+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043",
+   "expediente": "2584/2026",
+   "titulo": "Servicio de rutas turísticas guiadas y teatralizadas del Ayuntamiento de Alcalá de Xivert-Alcossebre",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zXR7HNUac46sNfRW6APEDw%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "63514000"
+   ],
+   "importeSinIva": 31800,
+   "plazo": {
+    "fecha": "2026-10-02",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-17",
+   "actualizado": "2026-11-20T09:45:41.087+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480156": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480156",
+   "expediente": "2856/2026",
+   "titulo": "Obras de construcción de pista de padel y mejora de la zona deportiva en La Ribera de Cabanes.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GvYJ8cx%2FYNJ9PLkba5eRog%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Obras",
+   "cpv": [
+    "45212210"
+   ],
+   "importeSinIva": 112611.18,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-21",
+   "actualizado": "2026-11-19T07:25:14.590+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480480": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480480",
+   "expediente": "JGL-CON_PATR/2026000045",
+   "titulo": "Licitación de una barra para el concierto de fin de año",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3xd4nzjhcmoZDGvgaZEVxQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "55410000"
+   ],
+   "importeSinIva": 210,
+   "plazo": {
+    "fecha": "2026-10-05",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-21",
+   "actualizado": "2026-11-16T13:02:30.458+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480984": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480984",
+   "expediente": "1201/2026",
+   "titulo": "Contrato basado para servicio recogida domiciliaria de residuos",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iLgvHsBAwlzVGIpKDxgsAQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Sant Mateu",
+   "municipio": "Sant Mateu",
+   "tipo": "Servicios",
+   "cpv": [
+    "90511100",
+    "90511200",
+    "90511300"
+   ],
+   "importeSinIva": 780041.58,
+   "plazo": {
+    "fecha": "2026-10-02",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-18",
+   "actualizado": "2026-11-27T11:04:40.233+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496698": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496698",
+   "expediente": "27/2026",
+   "titulo": "El contrato tendrá por objeto la ejecución de las obras DE CONSTRUCCIÓN DE LA ESTACIÓN INTERMODAL DE AUTOBUSES DE BENICARLÓ , de conformidad con lo dispuesto en el presente pliego y en el proyecto aprobado por la Junta de Gobierno local de fecha 17 de agosto de 2026, redactado por los Servicios Técnicos Municipales, documentos todos ellos que revisten carácter contractual.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YKbwx2ZefzAtm4eBPtV6eQ%3D%3D",
+   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
+   "municipio": "Benicarló",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000",
+    "45213311"
+   ],
+   "importeSinIva": 1558461.68,
+   "plazo": {
+    "fecha": "2026-09-21",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-01",
+   "actualizado": "2026-11-24T13:34:52.075+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496974": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496974",
    "expediente": "163/2026",
@@ -24,6 +596,49 @@
    "actualizado": "2026-12-11T19:15:47.752+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497215": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497215",
+   "expediente": "19347/2026",
+   "titulo": "Servicio de gestión, explotación y eliminación de los residuos del ecoparque fijo municipal y ecoparque móvil en el municipio de Benicàssim",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GqNpxtJiYJNVkTabT%2FRM8A%3D%3D",
+   "organo": "Junta de Gobierno Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Servicios",
+   "cpv": [
+    "90500000",
+    "90510000"
+   ],
+   "importeSinIva": 919340.76,
+   "plazo": {
+    "fecha": "2026-09-28",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-08-30",
+   "actualizado": "2026-12-02T11:25:41.814+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497316": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497316",
+   "expediente": "JGL-OBR/2026000044",
+   "titulo": "Construcción de 204 nichos y 6 fosas cuádruples en el Cementerio Municipal (PLAN IMPULSA)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y%2BZ%2FyqzIbqFrhBlEHQFSKA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Obras",
+   "cpv": [
+    "45210000"
+   ],
+   "importeSinIva": 162420.98,
+   "plazo": {
+    "fecha": "2026-09-17",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-08-28",
+   "actualizado": "2026-11-11T10:05:12.286+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498679": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498679",
    "expediente": "952/2026",
@@ -44,6 +659,508 @@
    "estado": "RES",
    "publicado": "2026-09-08",
    "actualizado": "2026-12-14T11:45:25.860+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498711": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498711",
+   "expediente": "2712/2026",
+   "titulo": "Servicio de prevención de riesgos laborales",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z%2Bk5T5Z5f%2BZ70UvEyYJSGw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Servicios",
+   "cpv": [
+    "71317000",
+    "80550000",
+    "80560000",
+    "85140000"
+   ],
+   "importeSinIva": 8500,
+   "plazo": {
+    "fecha": "2026-09-22",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-08",
+   "actualizado": "2026-11-11T09:35:21.557+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499211": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499211",
+   "expediente": "PATRIM_4948/2026",
+   "titulo": "Concesión demanial de los puestos del Mercado Interior de Moncofa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BTm9n8QwFVKAAM7L03kM8A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Moncofa",
+   "municipio": "Moncofa",
+   "tipo": "Patrimonial",
+   "cpv": [],
+   "importeSinIva": 72276,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-07",
+   "actualizado": "2026-11-25T13:12:21.540+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499458": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499458",
+   "expediente": "909/2026",
+   "titulo": "Obras de Adecuación de la C/ San José. Càlig",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uGkRxm3xKI0QyBAnWzHfCg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Càlig",
+   "municipio": "Càlig",
+   "tipo": "Obras",
+   "cpv": [
+    "45200000",
+    "45000000"
+   ],
+   "importeSinIva": 46478.42,
+   "plazo": {
+    "fecha": "2026-09-24",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-04",
+   "actualizado": "2026-11-06T13:42:49.295+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545306": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545306",
+   "expediente": "113/2026",
+   "titulo": "Rehabilitación interior del inmueble municipal \"Casa Abadía\" para uso como vivienda pública",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M9mlrM63Qj6TylGzYmBF9Q%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Ares del Maestrat",
+   "municipio": "Ares del Maestrat",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000"
+   ],
+   "importeSinIva": 71187.3,
+   "plazo": {
+    "fecha": "2026-10-18",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-22",
+   "actualizado": "2026-11-10T13:54:39.060+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545812": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545812",
+   "expediente": "310/2026",
+   "titulo": "Obra \"acondicionamiento del acceso a la piscina municipal y casal jove de Alfondeguilla”",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UUG541%2BpbYrECtSnloz%2BZQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Alfondeguilla",
+   "municipio": "Alfondeguilla",
+   "tipo": "Obras",
+   "cpv": [
+    "45233252",
+    "45212000",
+    "45200000"
+   ],
+   "importeSinIva": 88488.4,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "12:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-21",
+   "actualizado": "2026-11-11T19:45:31.660+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571276": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571276",
+   "expediente": "7799/2026",
+   "titulo": "Concesión administrativa de dominio público para uso privativo: \"Explotación de local del Centro social de la 3ª Edad, sito en c/Dr. Federico Michavila Paús, 1, como bar-cafetería\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FKVrYaaHfAjgL1BHd3qjQA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "55410000",
+    "92330000"
+   ],
+   "importeSinIva": 4025,
+   "plazo": {
+    "fecha": "2026-11-12",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-28",
+   "actualizado": "2026-12-10T10:36:22.441+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571604": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571604",
+   "expediente": "JGL-SERV/2026000047",
+   "titulo": "Servicio de organización de la cabalgata de reyes del año 2027",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O5x6MQMMbFJ4zIRvjBVCSw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952100"
+   ],
+   "importeSinIva": 41211.98,
+   "plazo": {
+    "fecha": "2026-10-14",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-28",
+   "actualizado": "2026-11-30T11:53:41.359+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571827": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571827",
+   "expediente": "C153/26G7287/2026",
+   "titulo": "El arrendamiento sin opción de compra y el mantenimiento de equipos de impresión con destino a dependencias municipales del Ayuntamiento de Burriana.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ykoc1cmg0z436J9Lctlsuw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Suministros",
+   "cpv": [
+    "30120000",
+    "50313000"
+   ],
+   "importeSinIva": 36950,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-25",
+   "actualizado": "2026-11-23T09:43:04.770+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571936": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571936",
+   "expediente": "159/2026",
+   "titulo": "Mejora del Firme y Renovación de Redes en Calle Purísima y Avenida Constitución",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WW4buQrB%2F%2BX9pbnDwlaUlg%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Fanzara",
+   "municipio": "Fanzara",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000",
+    "45232000",
+    "45233252"
+   ],
+   "importeSinIva": 140942.66,
+   "plazo": {
+    "fecha": "2026-10-15",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-09-25",
+   "actualizado": "2026-11-10T15:10:07.207+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572201": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572201",
+   "expediente": "3632_1/2026",
+   "titulo": "Obras de reforma de las escuelas municipales infantiles: Chupetes, Biberons y Peücs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jplMQ9NIHYkwYTJJ03sHog%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45453100",
+    "45331000"
+   ],
+   "importeSinIva": 296679.88,
+   "plazo": {
+    "fecha": "2026-10-21",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-25",
+   "actualizado": "2026-12-09T12:45:40.853+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572379": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572379",
+   "expediente": "905/2026",
+   "titulo": "Suministro vehículo comercial ligero nuevo con caja abierta basculante",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fa8k0GDYl%2BnIGlsa0Wad%2Bw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Atzeneta del Maestrat",
+   "municipio": "Atzeneta del Maestrat",
+   "tipo": "Suministros",
+   "cpv": [
+    "34131000"
+   ],
+   "importeSinIva": 45000,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "12:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-24",
+   "actualizado": "2026-11-24T19:16:49.469+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585897": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585897",
+   "expediente": "121/2026",
+   "titulo": "Aprovechamiento cinegético del monte de utilidad pública UP-66 “Bovalar de Castell de Cabres”",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8hVrR%2BQcofxWhbmkna2nXQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Castell de Cabres",
+   "municipio": "Castell de Cabres",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "77600000"
+   ],
+   "importeSinIva": 766.8,
+   "plazo": {
+    "fecha": "2026-10-22",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-09-29",
+   "actualizado": "2026-11-16T12:19:13.628+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585911": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585911",
+   "expediente": "432/2026",
+   "titulo": "El objeto del proyecto es el de describir cualitativa y cuantitativamente, y valorar los trabajos necesarios para acometer las obras de reforma y adecuación de la piscina municipal de Bejis, que vienen definidas como obra completa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8MqhYhoftz25HQrHoP3G5A%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Bejís",
+   "municipio": "Bejís",
+   "tipo": "Obras",
+   "cpv": [
+    "45220000"
+   ],
+   "importeSinIva": 232933.88,
+   "plazo": {
+    "fecha": "2026-10-21",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-09-29",
+   "actualizado": "2026-11-06T14:20:16.203+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586132": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586132",
+   "expediente": "21407/2026",
+   "titulo": "Servicio de asistencia y asesoramiento técnico para el control de calidad (LOTE-1) y el servicio de educación ambiental (LOTE-2) del servicio de RSU, limpieza viaria y ecoparque del municipio de Benicàssim",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=m%2BrJKSUCoaTI8aL3PRS10Q%3D%3D",
+   "organo": "Junta de Gobierno Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Servicios",
+   "cpv": [
+    "71356200",
+    "80540000",
+    "90700000",
+    "79313000"
+   ],
+   "importeSinIva": 786187.11,
+   "plazo": {
+    "fecha": "2026-10-28",
+    "hora": "23:57"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-29",
+   "actualizado": "2026-11-11T13:54:14.972+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593363": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593363",
+   "expediente": "98/2025",
+   "titulo": "Mejora de espacios deportivo (frontón) y de ocio en Veo (Plan Impulsa 2026 - 2027)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=04Jv57BXZeCExvMJXBMHHQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Alcudia de Veo",
+   "municipio": "Alcudia de Veo",
+   "tipo": "Obras",
+   "cpv": [
+    "45212290",
+    "43325000"
+   ],
+   "importeSinIva": 127626.02,
+   "plazo": {
+    "fecha": "2026-10-20",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-09-30",
+   "actualizado": "2026-11-11T12:13:55.318+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593645": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593645",
+   "expediente": "98577/2026",
+   "titulo": "Trabajos de limpieza, reparación, impermeabilización y pintura en el Templete y Vallados del Parque Ribalta de Castellón",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vff2%2BpnCxuqopEMYCmrbmw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45212350"
+   ],
+   "importeSinIva": 79929.79,
+   "plazo": {
+    "fecha": "2026-10-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-30",
+   "actualizado": "2026-11-16T10:38:18.546+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593648": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593648",
+   "expediente": "98704/2026",
+   "titulo": "Trabajos de subsanación de patologías estructurales y desperfectos en edificaciones, mejora del mobiliario y equipamiento del Parque Ribalta de Castellón.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LoDAPDg99ew2wEhQbcAqug%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45212350"
+   ],
+   "importeSinIva": 79722.62,
+   "plazo": {
+    "fecha": "2026-10-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-30",
+   "actualizado": "2026-11-13T12:55:22.582+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593805": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593805",
+   "expediente": "893/2026",
+   "titulo": "venta de una pala retrocargadora JCB 3CXSM 4T",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M4bbKHN4v6OHCIsjvJ3rhQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Les Coves de Vinromà",
+   "municipio": "Les Coves de Vinromà",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "34114000"
+   ],
+   "importeSinIva": 10300,
+   "plazo": {
+    "fecha": "2026-10-15",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-09-30",
+   "actualizado": "2026-12-10T14:15:46.668+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20602902": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20602902",
+   "expediente": "JGL-SUMIN/2026000048",
+   "titulo": "Suministro, implantación, migración de datos y mantenimiento de una aplicación informática para la gestión del Cementerio Municipal",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EYltNx8Wv5SIzo3LHNPGcQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Suministros",
+   "cpv": [
+    "48000000"
+   ],
+   "importeSinIva": 3704.18,
+   "plazo": {
+    "fecha": "2026-10-20",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-01",
+   "actualizado": "2026-11-27T12:59:08.881+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603232": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603232",
+   "expediente": "394/2026",
+   "titulo": "Suministro de mobiliario y equipamiento necesarios para el Centro Nuevo de Atención Diurna de Teresa en dos lotes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6h2%2F1BGx6%2B7s%2BnLj3vAg5A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Teresa",
+   "municipio": "Teresa",
+   "tipo": "Suministros",
+   "cpv": [
+    "39100000",
+    "33192000",
+    "39113000",
+    "39112000",
+    "39224000",
+    "39121000",
+    "33182100"
+   ],
+   "importeSinIva": 17075,
+   "plazo": {
+    "fecha": "2026-10-16",
+    "hora": "13:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-01",
+   "actualizado": "2026-11-13T09:02:50.595+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603360": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603360",
+   "expediente": "906/2026",
+   "titulo": "gestionar el servicio de recogida deresiduos sólidos urbanos",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uVVQ%2B9ckiXzVGIpKDxgsAQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Les Coves de Vinromà",
+   "municipio": "Les Coves de Vinromà",
+   "tipo": "Servicios",
+   "cpv": [
+    "90511100"
+   ],
+   "importeSinIva": 574248.45,
+   "plazo": {
+    "fecha": "2026-10-19",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-01",
+   "actualizado": "2026-11-30T09:00:00.000+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603571": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603571",
+   "expediente": "2746/2026",
+   "titulo": "Servicio de Impartición de clases y actuaciones teatrales de la Escuela municipal de teatro de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TX44QgJGhLt6nTs9LZ9RhQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Servicios",
+   "cpv": [
+    "80510000"
+   ],
+   "importeSinIva": 19000,
+   "plazo": {
+    "fecha": "2026-10-13",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-01",
+   "actualizado": "2026-12-04T09:18:47.805+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611921": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611921",
+   "expediente": "C207/26G11447/2026",
+   "titulo": "Servicio de ocio y tiempo libre dirigido a personas con diversidad funcional, destinado a favorecer su inclusión social, autonomía personal, participación comunitaria y disfrute del tiempo libre.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1mhnfs7DwVFJ8Trn0ZPzLw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Servicios",
+   "cpv": [
+    "85312400"
+   ],
+   "importeSinIva": 27490.91,
+   "plazo": {
+    "fecha": "2026-10-19",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-02",
+   "actualizado": "2026-12-02T15:09:47.140+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611953": {
@@ -69,10 +1186,466 @@
    "actualizado": "2026-12-14T12:54:59.214+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622921": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622921",
+   "expediente": "22/2026",
+   "titulo": "El objeto del presente contrato lo constituye la contratación del lote n.º 2: Servicio de producción y gestión de la Feria de Navidad",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FyvK31qRaSdVq4S9zvaQpQ%3D%3D",
+   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
+   "municipio": "Benicarló",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952100",
+    "79900000"
+   ],
+   "importeSinIva": 38842.11,
+   "plazo": {
+    "fecha": "2026-11-06",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-05",
+   "actualizado": "2026-11-27T09:10:03.455+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657036": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657036",
+   "expediente": "484/2026",
+   "titulo": "Contrato mixto de suministros y servicios de reparación y sustitución de instalaciones y sistemas interactivos en los centros de Interpretación de la Entrada de Toros y Caballos, Torres medievales, Criptas de la Catedral y Museo del Aceite, por procedimiento abierto simplificado sumario.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YXDnFBAAefo2wEhQbcAqug%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Suministros",
+   "cpv": [
+    "39154000",
+    "34942000",
+    "32321300",
+    "72212500",
+    "92521100",
+    "32320000"
+   ],
+   "importeSinIva": 40661.16,
+   "plazo": {
+    "fecha": "2026-10-26",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-08",
+   "actualizado": "2026-11-09T13:02:30.432+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657099": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657099",
+   "expediente": "6352/2025",
+   "titulo": "Servicio \"Recogida y transporte de residuos domésticos y asimilables, suministro y mantemiento de contenedores y servicio de limpieza viaria del municipio de l'Alcora\".",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R0OGBTEyKKPCfVQHDepjGQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Servicios",
+   "cpv": [
+    "90511000",
+    "80540000",
+    "90511300",
+    "90513200",
+    "90600000",
+    "90611000",
+    "90700000",
+    "90511100",
+    "90512000",
+    "90610000",
+    "90511200",
+    "90511400",
+    "90690000",
+    "90612000"
+   ],
+   "importeSinIva": 10946230.18,
+   "plazo": {
+    "fecha": "2026-11-12",
+    "hora": "13:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-06",
+   "actualizado": "2026-11-17T10:09:24.259+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657338": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657338",
+   "expediente": "44328/2026",
+   "titulo": "Suministro e instalación de papeleras en las playas del Pinar, Gurugú y Serradal y un cubre contenedores en la zona de la Marjalería en Castellón de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aaGFNGWp%2FM9QFSeKCRun4Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "34928400",
+    "45233293"
+   ],
+   "importeSinIva": 85941.8,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-08",
+   "actualizado": "2026-11-27T09:11:11.798+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657376": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657376",
+   "expediente": "96901/2026",
+   "titulo": "Servicio de elaboración y desarrollo del Plan de comunicación y sensibilización ciudadana, actuación correspondiente a las acciones C2 dentro del Proyecto Castellón naturaleza en red que cuenta con el apoyo de la Fundación Biodiversidad del Ministerio para la Transición Ecológica y el Reto Demográfico financiado por la Unión Europea mediante la convocatoria de ayudas FEDER",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OYDtVjcsq60aF6cS8TCh%2FA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "79341200"
+   ],
+   "importeSinIva": 75537.19,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-08",
+   "actualizado": "2026-12-10T14:23:44.093+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657452": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657452",
+   "expediente": "601/2026",
+   "titulo": "Servicio de recogida domiciliaria de residuos sólidos urbanos",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=muMJd5B3VQM%2B1TMyIiZmzw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de La Salzadella",
+   "municipio": "La Salzadella",
+   "tipo": "Servicios",
+   "cpv": [
+    "90511100",
+    "90512000",
+    "90511200",
+    "90511000",
+    "90511300"
+   ],
+   "importeSinIva": 243824.61,
+   "plazo": {
+    "fecha": "2026-10-26",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-08",
+   "actualizado": "2026-11-24T11:28:37.462+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657851": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657851",
+   "expediente": "D212/2026/17",
+   "titulo": "Servicios técnicos, servicios generales (carga y descarga, portería y acomodación) y alquiler de material técnico para la preparación, ejecución y desarrollo de las actuaciones, espectáculos y actividades que programe el Ayuntamiento de Onda en el teatro Mónaco, sala La Cassola y Campaneta",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tq0V9aGrvt8adbH3CysQuQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "51313000",
+    "63100000",
+    "71318100",
+    "92370000"
+   ],
+   "importeSinIva": 66115.7,
+   "plazo": {
+    "fecha": "2026-10-22",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-11-17T14:57:54.757+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657896": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657896",
+   "expediente": "2732/2026",
+   "titulo": "Suministro en régimen de compra de iluminación ornamental para fiestas de Navidad",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=stEn9Rbg%2F6KP%2Bo96UAV7cQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Suministros",
+   "cpv": [
+    "34991000"
+   ],
+   "importeSinIva": 24793.39,
+   "plazo": {
+    "fecha": "2026-10-22",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-11-19T09:04:45.193+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658047": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658047",
+   "expediente": "D212/2026/18",
+   "titulo": "Implantación y puesta en producción de la plataforma municipal de datos ONDATA en la nube, con migración de datos, integración de fuentes y cuadros de mando",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=arbYQuLtTrS9Hd5zqvq9cg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "72263000",
+    "72300000",
+    "72311100",
+    "72316000"
+   ],
+   "importeSinIva": 59900,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "14:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-11-09T14:56:50.839+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658064": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658064",
+   "expediente": "2026/00005427N",
+   "titulo": "El suministro en régimen de alquiler y el servicio para la instalación, puesta en funcionamiento, mantenimiento y posterior desmontaje y retirada, de toda la iluminación extraordinaria de las calles de Peñíscola durante las fiestas que se detallan en el PCAP, así como la redacción del Proyecto de iluminación, tal como se indica en el Pliego de Prescripciones Técnicas Particulares.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uWgHg4Iuwer10HRJw8TEnQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Peñíscola",
+   "municipio": "Peñíscola",
+   "tipo": "Suministros",
+   "cpv": [
+    "31527200",
+    "50232100"
+   ],
+   "importeSinIva": 481282,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-12-07T09:00:00.000+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658139": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658139",
+   "expediente": "245/2026",
+   "titulo": "Obras de rehabilitación parcial de la Capilla de la Virgen de Gracia de Segorbe",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qhWusGuMHIYkJPJS%2BPS9vg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Obras",
+   "cpv": [
+    "45200000"
+   ],
+   "importeSinIva": 76160,
+   "plazo": {
+    "fecha": "2026-10-23",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-11-09T13:43:51.480+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658479": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658479",
+   "expediente": "26/2026",
+   "titulo": "concesión administrativa de los puestos de venta y espacios para almacén y cámara frigorífica, vacantes en el Mercado Municipal que se relacionan a continuación, con la finalidad y la obligación de destinarlos a la actividad o a la venta de los productos correspondientes al sector de actividad previsto, de conformidad con el PPT redactado por los Servicios de Comercio",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KJtCquxCgM2LAncw3qdZkA%3D%3D",
+   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
+   "municipio": "Benicarló",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "55900000"
+   ],
+   "importeSinIva": 113543.6,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-07",
+   "actualizado": "2026-12-11T08:39:03.527+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658708": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658708",
+   "expediente": "2026/00000293Q",
+   "titulo": "Contrato de servicios de organización, gestión y dinamización de dos mercados temáticos y una actividad de animación lúdico cultural en Peñíscola",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FZGFLW23mAbN3k3tjedSGw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Peñíscola",
+   "municipio": "Peñíscola",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952000",
+    "92000000"
+   ],
+   "importeSinIva": 80500,
+   "plazo": {
+    "fecha": "2026-10-21",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-06",
+   "actualizado": "2026-11-26T14:09:07.150+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20676687": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20676687",
+   "expediente": "16164/2026",
+   "titulo": "Servicio de ayuda a domicilio del Ayuntamiento de Castelló de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sswBq27aRifECtSnloz%2BZQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "85000000",
+    "85300000"
+   ],
+   "importeSinIva": 5253702.66,
+   "plazo": {
+    "fecha": "2026-11-06",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-09",
+   "actualizado": "2026-11-30T09:00:00.000+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20681921": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20681921",
+   "expediente": "85354/2026",
+   "titulo": "Suministro de 11 equipos de intervención estructural para el Servicio de Prevención, Extinción de Incendios y Salvamento del Ayuntamiento de Castellón de la Plana, dividido en 2 lotes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dTsVbfBgTV%2Bzz8fXU2i3eQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "35113400",
+    "18830000"
+   ],
+   "importeSinIva": 23181.82,
+   "plazo": {
+    "fecha": "2026-10-28",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-13",
+   "actualizado": "2026-12-10T13:08:51.366+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682123": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682123",
+   "expediente": "475/2026",
+   "titulo": "Reforma y ampliación del Centro de Salud de La Salzadella",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cvm%2BNhSqiiCGCFcHcNGIlQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de La Salzadella",
+   "municipio": "La Salzadella",
+   "tipo": "Obras",
+   "cpv": [
+    "45210000",
+    "45454000"
+   ],
+   "importeSinIva": 347409.87,
+   "plazo": {
+    "fecha": "2026-11-02",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-13",
+   "actualizado": "2026-12-10T08:58:30.952+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682415": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682415",
+   "expediente": "9526/2026",
+   "titulo": "Servicio de retirada de vehículos de las vías públicas.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yJSVZe0TZa9Whbmkna2nXQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Servicios",
+   "cpv": [
+    "50118110"
+   ],
+   "importeSinIva": 20000,
+   "plazo": {
+    "fecha": "2026-10-29",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-13",
+   "actualizado": "2026-11-24T13:40:43.259+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689453": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689453",
+   "expediente": "JGL-SERV/2026000051",
+   "titulo": "Recogida y gestión residuos sanitarios Braun Avitum Nefrovall",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vIRCFEHyC2r9pbnDwlaUlg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Servicios",
+   "cpv": [
+    "90512000"
+   ],
+   "importeSinIva": 7680,
+   "plazo": {
+    "fecha": "2026-10-28",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-14",
+   "actualizado": "2026-11-30T12:28:59.226+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689547": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689547",
+   "expediente": "939/2026",
+   "titulo": "Es objeto del presente contrato: es la prestación del servicio de “Escoles municipals de Nadal, Pascua y Estiu” para el año escolar 2026/2027",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u%2F9XxlFPcaSP%2Bo96UAV7cQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Les Coves de Vinromà",
+   "municipio": "Les Coves de Vinromà",
+   "tipo": "Servicios",
+   "cpv": [
+    "80410000",
+    "92000000"
+   ],
+   "importeSinIva": 27824.34,
+   "plazo": {
+    "fecha": "2026-10-29",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-14",
+   "actualizado": "2026-12-03T14:42:15.555+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697695": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697695",
+   "expediente": "D22/2026/18",
+   "titulo": "Servicio de disparo del Castillo de fuegos artificiales Viva La Fira en la procesion de los Patrones el domingo 18 de octubre durante la celebración de la Fira d' Onda 2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KpH02HAW5c35Rey58Yagpg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Privado",
+   "cpv": [
+    "92360000"
+   ],
+   "importeSinIva": 6650,
+   "plazo": {
+    "fecha": "2026-10-16",
+    "hora": "14:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-12-07",
+   "actualizado": "2026-12-07T09:19:45.051+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697704": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697704",
    "expediente": "C264/26G16897/2026",
-   "titulo": "Servicio de Asistencia Técnica y Coordinación de Seguridad y Salud durante las obras del PROYECTO DE ACONDICIONAMIENTO DEL CAMÍ FONDO ENTRE LA AV. VICENTE CAÑADA BLANCH Y LA AV. UNIÓN EUROPEA de Burriana, aprobado por  acuerdo de la Junta de Gobierno Local de fecha 17 de septiembre de 2026.",
+   "titulo": "Servicio de Asistencia Técnica y Coordinación de Seguridad y Salud durante las obras del PROYECTO DE ACONDICIONAMIENTO DEL CAMÍ FONDO ENTRE LA AV. VICENTE CAÑADA BLANCH Y LA AV. UNIÓN EUROPEA de Burriana, aprobado por acuerdo de la Junta de Gobierno Local de fecha 17 de septiembre de 2026.",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zks3K%2B%2B04SEeC9GJQOEBkQ%3D%3D",
    "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
    "municipio": "Borriana",
@@ -97,7 +1670,7 @@
    "titulo": "Contratación de los Servicios de Actividades Extraescolares y Complementarias para Escolares y Centros Educativos de Vinaròs en 2 Lotes: LOTE 1 Escuela de Navidad; LOTE 2: Talleres sobre Redes Sociales Autoestima e Imagen Corporal.",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cthFNRb1CG7gL1BHd3qjQA%3D%3D",
    "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
-   "municipio": "Vinarós",
+   "municipio": "Vinaròs",
    "tipo": "Servicios",
    "cpv": [
     "92331210",
@@ -114,6 +1687,119 @@
    "estado": "EV",
    "publicado": "2026-10-15",
    "actualizado": "2026-12-14T09:14:28.514+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705427": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705427",
+   "expediente": "BURR16660/2026-PM9-PM 10",
+   "titulo": "Son objeto de contratación: - Lote 1 Obras de ejecución del proyecto \"Dotación de accesibilidad al polideportivo Sant Blai de Burriana\" - Lote 2 Obras de ejecución del proyecto \"Mejora de las condiciones de estanqueidad del polideportivo municipal Sant Blai en Burriana\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NvCEy043dPnECtSnloz%2BZQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000",
+    "45212221",
+    "45261000",
+    "45443000",
+    "45200000",
+    "45212200"
+   ],
+   "importeSinIva": 952036.08,
+   "plazo": {
+    "fecha": "2026-11-05",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-16",
+   "actualizado": "2026-11-24T09:17:30.964+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705447": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705447",
+   "expediente": "BURR 16353/2026-PM 8/2026",
+   "titulo": "Ejecución de las obras \"Acondicionamiento del Cami Fondo entre la avda. Vicente Cañada Blanch y la avda. Unión Europea\" (PM 8/2026).",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4jDd2ZU0f2r5Rey58Yagpg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Obras",
+   "cpv": [
+    "45230000"
+   ],
+   "importeSinIva": 810884.09,
+   "plazo": {
+    "fecha": "2026-11-05",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-16",
+   "actualizado": "2026-11-27T07:46:03.451+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705716": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705716",
+   "expediente": "21119/2026",
+   "titulo": "Adquisición por compra de un vehículo tipo furgón de atestados con destino a la Policía Local del Ayuntamiento de Benicàssim.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lVYnx4Tv5EeOUi78BmzhOQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "34114200"
+   ],
+   "importeSinIva": 66115.7,
+   "plazo": {
+    "fecha": "2026-11-02",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-16",
+   "actualizado": "2026-11-11T09:14:33.005+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20706071": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20706071",
+   "expediente": "94214/2026",
+   "titulo": "Servicio de mediación de los seguros privados del Ayuntamiento de Castelló",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0HO%2FZApnLb27JOCXkOhcDg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "66518100"
+   ],
+   "importeSinIva": 153960,
+   "plazo": {
+    "fecha": "2026-11-02",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-16",
+   "actualizado": "2026-12-03T13:46:07.787+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20715616": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20715616",
+   "expediente": "2967/2026",
+   "titulo": "Servicio de gestoría laboral y tributaria",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9EHTToeIxyE3vLk2DU2Ddg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Servicios",
+   "cpv": [
+    "79221000",
+    "79222000",
+    "79631000",
+    "79211110"
+   ],
+   "importeSinIva": 9917.36,
+   "plazo": {
+    "fecha": "2026-11-03",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-19",
+   "actualizado": "2026-12-01T12:13:51.687+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20716076": {
@@ -137,6 +1823,160 @@
    "estado": "EV",
    "publicado": "2026-10-18",
    "actualizado": "2026-12-11T14:10:45.658+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20744108": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20744108",
+   "expediente": "656/2026",
+   "titulo": "Suministro de infraestructuras eléctricas, instalación, mantenimiento, conservación, montaje y desmontaje, encendido y apagado diario, de la iluminación extraordinaria de las fiestas patronales de Segorbe y de la Pedanía de Peñalba, así como de las fiestas de Navidad de ambas poblaciones.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7fZSRBUnzUgmMOlAXxDEjw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Suministros",
+   "cpv": [
+    "34991000",
+    "31520000"
+   ],
+   "importeSinIva": 36363.66,
+   "plazo": {
+    "fecha": "2026-11-04",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-20",
+   "actualizado": "2026-11-16T07:36:57.951+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757768": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757768",
+   "expediente": "870/2026",
+   "titulo": "Servicio de asesoramiento e información pública en materia de meteorología y riesgos asociados a la misma en el municipio de Segorbe.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9TpKcOty%2B0OP%2Bo96UAV7cQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Servicios",
+   "cpv": [
+    "71317000"
+   ],
+   "importeSinIva": 21600,
+   "plazo": {
+    "fecha": "2026-11-06",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-22",
+   "actualizado": "2026-11-16T07:46:41.876+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767383": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767383",
+   "expediente": "C156/26G7292/2026",
+   "titulo": "Servicio de prevención de riesgos labores ajeno para el Ayuntamiento de Burriana, mediante una entidad especializada y debidamente acreditada",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ceFjegIGNmx70UvEyYJSGw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Servicios",
+   "cpv": [
+    "85140000",
+    "85148000",
+    "71317210",
+    "71317200",
+    "80550000"
+   ],
+   "importeSinIva": 42364,
+   "plazo": {
+    "fecha": "2026-11-09",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-23",
+   "actualizado": "2026-12-04T13:51:03.018+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767549": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767549",
+   "expediente": "82331/2026",
+   "titulo": "Adquisición de un vehículo unidad de mando y coordinación para el Servicio de Prevención, Extinción de Incendios y Salvamento del Ayuntamiento de Castellón de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SL4tJdnCnCDXOjazN1Dw9Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "34114100",
+    "34144213"
+   ],
+   "importeSinIva": 332000,
+   "plazo": {
+    "fecha": "2026-11-20",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-23",
+   "actualizado": "2026-12-04T10:14:02.621+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767559": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767559",
+   "expediente": "9083/2026",
+   "titulo": "Ejecución del proyecto de obras de \"Derribo y adecuación de solar de la antgua fábrica de Azulejos Sanchis de l'Alcora\".",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QkGueFkUjcXpxJFXpLZ%2B2A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Obras",
+   "cpv": [
+    "45110000"
+   ],
+   "importeSinIva": 900915.88,
+   "plazo": {
+    "fecha": "2026-11-13",
+    "hora": "13:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-23",
+   "actualizado": "2026-12-10T14:16:13.243+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767729": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767729",
+   "expediente": "144259/2025",
+   "titulo": "Servicio de desbroce de caminos y parcelas y de trabajos silvícolas en cubiertas vegetales del término municipal de Castellón de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F%2FOO9dsufUt%2FP7lJ7Fu0SA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "77312000",
+    "77230000"
+   ],
+   "importeSinIva": 599975,
+   "plazo": {
+    "fecha": "2026-11-20",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-23",
+   "actualizado": "2026-11-27T09:31:39.269+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767734": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767734",
+   "expediente": "120414/2025",
+   "titulo": "Servicio de prevención y control de la legionelosis en los edificios y dependencias municipales, colegios y fuentes de agua de consumo humano del Ayuntamiento de Castelló de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dCZ8qYqe8V%2BGCFcHcNGIlQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "90920000"
+   ],
+   "importeSinIva": 912771,
+   "plazo": {
+    "fecha": "2026-11-20",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-23",
+   "actualizado": "2026-12-03T08:43:10.044+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777035": {
@@ -163,6 +2003,48 @@
    "actualizado": "2026-12-14T14:28:29.280+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780066": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780066",
+   "expediente": "247/2026",
+   "titulo": "Aprovechamiento forestal de plantas aromáticas, medicinales, alimentarias y ornamentales del monte TOSSAL D'EN SABATER U.P.-028.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FUqW1PErxyPI8aL3PRS10Q%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Herbés",
+   "municipio": "Herbés",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "77210000"
+   ],
+   "importeSinIva": 82.64,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-10-26",
+   "actualizado": "2026-11-09T13:31:06.643+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780132": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20780132",
+   "expediente": "998/2026",
+   "titulo": "Ejecución de las obras de «Adecuación calle en Proyecto C», en el término municipal de Albocàsser, incluyendo la urbanización del vial, movimiento de tierras, redes de abastecimiento de agua potable y saneamiento, alumbrado público, baja tensión, muros y cerramientos, firmes y pavimentación, así como la gestión de residuos y las medidas de seguridad y salud.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Ftuw2SRVVYTLIx6q1oPaMg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Albocàsser",
+   "municipio": "Albocàsser",
+   "tipo": "Obras",
+   "cpv": [
+    "45233252"
+   ],
+   "importeSinIva": 90819.11,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-26",
+   "actualizado": "2026-12-01T11:35:16.276+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20787783": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20787783",
    "expediente": "JGL-OBR/2026000049",
@@ -182,6 +2064,137 @@
    "estado": "EV",
    "publicado": "2026-10-27",
    "actualizado": "2026-12-14T12:49:01.937+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797864": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797864",
+   "expediente": "2896/2026",
+   "titulo": "Suministro de mobiliario para el nuevo edificio \"Espai d'Arts\" en Alcalà de Xivert",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j1%2FEsS334fkXhk1FZxEyvw%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Suministros",
+   "cpv": [
+    "39100000"
+   ],
+   "importeSinIva": 37190.08,
+   "plazo": {
+    "fecha": "2026-11-11",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-28",
+   "actualizado": "2026-12-09T11:31:46.452+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20798005": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20798005",
+   "expediente": "536/2026",
+   "titulo": "Licitación obra \"Adecuación calles Grau i Gras i Eres Tancades\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QgcjPowAQRmLAncw3qdZkA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Benassal",
+   "municipio": "Benassal",
+   "tipo": "Obras",
+   "cpv": [
+    "45233252",
+    "45232410",
+    "45112400",
+    "45200000"
+   ],
+   "importeSinIva": 105021.07,
+   "plazo": {
+    "fecha": "2026-11-17",
+    "hora": "14:00"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-10-28",
+   "actualizado": "2026-12-11T11:20:45.677+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806885": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806885",
+   "expediente": "5768/2026",
+   "titulo": "Dirección de la intervención arqueológica del proyecto de \"Recuperación del edificio fundacional (1726-1727) de la Real Fábrica de Loza y Porcelana del Conde de Aranda de l'Alcora\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fCtPvnpCqA6ExvMJXBMHHQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Servicios",
+   "cpv": [
+    "71351914"
+   ],
+   "importeSinIva": 199979.5,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "13:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-10-29",
+   "actualizado": "2026-11-25T07:10:14.113+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20816445": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20816445",
+   "expediente": "3092/2026",
+   "titulo": "Obra Pista Deportiva Cubierta dentro de los Planes Impulsa y Extraordinario + Deporte para 2026/2027 de la Diputación",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uLB7d5U%2F1c3ECtSnloz%2BZQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Chilches Xilxes",
+   "municipio": "Chilches Xilxes",
+   "tipo": "Obras",
+   "cpv": [
+    "45223500",
+    "45223800",
+    "45212221"
+   ],
+   "importeSinIva": 1212899.12,
+   "plazo": {
+    "fecha": "2026-11-19",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-10-30",
+   "actualizado": "2026-12-01T09:55:26.511+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20824261": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20824261",
+   "expediente": "117/2026",
+   "titulo": "Suministro de astilla",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ykA8lBpXwoTgL1BHd3qjQA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Portell de Morella",
+   "municipio": "Portell de Morella",
+   "tipo": "Suministros",
+   "cpv": [
+    "09111400"
+   ],
+   "importeSinIva": 114792.08,
+   "plazo": {
+    "fecha": "2026-11-17",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-02",
+   "actualizado": "2026-12-02T08:06:03.323+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827825": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827825",
+   "expediente": "335/2026",
+   "titulo": "Servicio de comunicación, redes sociales y campañas de promoción turística del Patronato Municipal de Turismo de Castellón.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=D19eMWbkBo9eKgd8LfVV9g%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Turismo del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "79340000"
+   ],
+   "importeSinIva": 123966.94,
+   "plazo": {
+    "fecha": "2026-11-19",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-03",
+   "actualizado": "2026-12-11T09:50:13.699+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827886": {
@@ -206,6 +2219,242 @@
    "actualizado": "2026-12-11T15:21:53.423+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827911": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827911",
+   "expediente": "293/2026",
+   "titulo": "Ejecución de las obras de Implantación de medidas de evacuación aguas de lluvia en las calles adyacentes de la C/ Vinaròs y mejora de la pavimentación y aceras en la C/ San Rafael de San Rafael del Río",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S9Bn3rkFNtQtm4eBPtV6eQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de San Rafael del Río",
+   "municipio": "San Rafael del Río",
+   "tipo": "Obras",
+   "cpv": [
+    "45232130",
+    "45233222"
+   ],
+   "importeSinIva": 116364.9,
+   "plazo": {
+    "fecha": "2026-11-23",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-03",
+   "actualizado": "2026-11-24T15:15:16.698+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827922": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827922",
+   "expediente": "601/2026",
+   "titulo": "Servicio de organización, producción artística y técnica de los conciertos y espectáculos musicales en REFEYME Fiestas de la Magdalena 2027 incluyendo servicios de instalación y montaje de las infraestructuras técnicas, los servicios de seguridad necesarios, así como la explotación de barras para venta de bebida",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OCzix2JzhRAZDGvgaZEVxQ%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952000",
+    "79952100",
+    "79953000"
+   ],
+   "importeSinIva": 223958,
+   "plazo": {
+    "fecha": "2026-11-19",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-03",
+   "actualizado": "2026-12-10T13:31:54.136+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827964": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827964",
+   "expediente": "418/2026",
+   "titulo": "Ejecución de las obras del proyecto de Mejoras de la accesibilidad en el Ayuntamiento de Costur",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=n6QsvSm1srQ%2B1TMyIiZmzw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Costur",
+   "municipio": "Costur",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000",
+    "45262700",
+    "45313100"
+   ],
+   "importeSinIva": 53723.03,
+   "plazo": {
+    "fecha": "2026-10-29",
+    "hora": "10:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-23",
+   "actualizado": "2026-11-23T14:38:11.618+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836235": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836235",
+   "expediente": "320/2026 Operacion tesoreria",
+   "titulo": "Concertación operación de tesoreria",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dpqZJbxuuCp9PLkba5eRog%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Santa Magdalena de Pulpis",
+   "municipio": "Santa Magdalena de Pulpis",
+   "tipo": "Privado",
+   "cpv": [
+    "66113000"
+   ],
+   "importeSinIva": 6776,
+   "plazo": {
+    "fecha": "2026-11-18",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-04",
+   "actualizado": "2026-11-18T18:49:17.280+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836505": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836505",
+   "expediente": "7723/2026",
+   "titulo": "Contrato patrimonial para la adquisición directa por parte del Ayuntamiento de l’Alcora del bien inmueble sito en paraje la Ermita de Araia, polígono 38, parcela 97.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BUsDN%2FMQV6gl5NjlNci%2BtA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "70121200"
+   ],
+   "importeSinIva": 8661,
+   "plazo": {
+    "fecha": "2026-11-03",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-25",
+   "actualizado": "2026-11-25T11:32:01.632+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836560": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836560",
+   "expediente": "173/2026",
+   "titulo": "El objeto de contratación es la adquisición de un vehículo eléctrico para el Ayuntamiento de Palanques",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h8AwN%2BpRp%2FtrSd8H4b2soA%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Palanques",
+   "municipio": "Palanques",
+   "tipo": "Suministros",
+   "cpv": [
+    "34144900"
+   ],
+   "importeSinIva": 30522.19,
+   "plazo": {
+    "fecha": "2026-11-09",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-11-04",
+   "actualizado": "2026-11-17T14:40:07.465+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836797": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836797",
+   "expediente": "6551/2026",
+   "titulo": "adquisición directa del inmueble sito en c/Moliners, 29, por su interés histórico, artístico y urbano.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tkmc%2FYEFFK1VYjgxA4nMUw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "70121200"
+   ],
+   "importeSinIva": 80000,
+   "plazo": {
+    "fecha": "2026-10-22",
+    "hora": "13:00"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-25",
+   "actualizado": "2026-11-25T11:34:46.948+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836834": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836834",
+   "expediente": "9753/2026",
+   "titulo": "Contratación del Servicio Integral de Organización, Producción y Ejecución de la Campaña Comercial de Navidad del Ayuntamiento de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cJWMaXR9UBacTfjQf3USOg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952100"
+   ],
+   "importeSinIva": 94500,
+   "plazo": {
+    "fecha": "2026-11-12",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-04",
+   "actualizado": "2026-12-11T12:39:58.157+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836864": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836864",
+   "expediente": "10304/2026",
+   "titulo": "Contratación del Servicio Integral de Organización, Producción y Ejecución de la Programación de Navidad 2026-2027 organizada por la Concejalía de Fiestas del Ayuntamiento de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mw8GBkhjwszgL1BHd3qjQA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Servicios",
+   "cpv": [
+    "79952100"
+   ],
+   "importeSinIva": 99700,
+   "plazo": {
+    "fecha": "2026-11-12",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-04",
+   "actualizado": "2026-12-10T10:06:45.055+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845704": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845704",
+   "expediente": "2025/00021444G",
+   "titulo": "Contratar las obras necesarias para proceder a la instalación de la \"planta de tratamiento de aguas mediante filtros de carbón activo granular (Filtros CAG)\", en la captación de Court de Carinyena, en el término municipal de Vila-real",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9FImZ3B2q7PLIx6q1oPaMg%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Obras",
+   "cpv": [
+    "45252126"
+   ],
+   "importeSinIva": 725397.95,
+   "plazo": {
+    "fecha": "2026-12-01",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-05",
+   "actualizado": "2026-12-10T13:18:32.983+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845806": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845806",
+   "expediente": "29039/2025",
+   "titulo": "Concesión demanial para la explotación y mantenimiento del quiosco municipal ubicado en la Plaza Josefina López de Castelló de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YeeemmdSGWB4zIRvjBVCSw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "55330000"
+   ],
+   "importeSinIva": 3010.73,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-05",
+   "actualizado": "2026-12-09T08:59:45.995+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845934": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845934",
    "expediente": "75400/2026",
@@ -226,6 +2475,50 @@
    "estado": "EV",
    "publicado": "2026-11-05",
    "actualizado": "2026-12-11T14:04:27.177+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846048": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846048",
+   "expediente": "8454/2026",
+   "titulo": "Obras de Instalación de Alumbrado exterior con Luminarias Solares en los sectores 5, 6, 7, 8 y 9 del municipio de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=birBSrXEuRSTylGzYmBF9Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Obras",
+   "cpv": [
+    "45316100"
+   ],
+   "importeSinIva": 998478.07,
+   "plazo": {
+    "fecha": "2026-12-01",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-05",
+   "actualizado": "2026-12-11T10:07:20.557+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20853995": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20853995",
+   "expediente": "6837/2026",
+   "titulo": "Terminación obras de mejora infraestructuras PI Senda Mitjana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3KwnraJwQfkl5NjlNci%2BtA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Nules",
+   "municipio": "Nules",
+   "tipo": "Obras",
+   "cpv": [
+    "45233140",
+    "45233290",
+    "45316110"
+   ],
+   "importeSinIva": 132574.85,
+   "plazo": {
+    "fecha": "2026-11-26",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-06",
+   "actualizado": "2026-11-16T14:53:18.782+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854009": {
@@ -255,7 +2548,7 @@
    "titulo": "Contratación de la Programación del Encendido de luces de Navidad",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6xEusY9w3inECtSnloz%2BZQ%3D%3D",
    "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
-   "municipio": "Vinarós",
+   "municipio": "Vinaròs",
    "tipo": "Servicios",
    "cpv": [
     "92312100"
@@ -268,6 +2561,181 @@
    "estado": "RES",
    "publicado": "2026-11-06",
    "actualizado": "2026-12-14T13:16:07.176+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854356": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854356",
+   "expediente": "2026/00016842K",
+   "titulo": "Contratar el servicio de monitores para las actividades deportivas del Servicio Municipal de deportes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WmG0vu%2B8V6PVGIpKDxgsAQ%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Servicios",
+   "cpv": [
+    "92600000"
+   ],
+   "importeSinIva": 616000,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-06",
+   "actualizado": "2026-11-11T13:51:43.897+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854559": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854559",
+   "expediente": "2025/00016146L*",
+   "titulo": "Suministro de materiales e instalación de cierres metálicos y puertas automáticas del edificio del mercado central municipal de Vila-real y de los puestos de venta",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=35rkDruC4bPE6P%2FuLemXRw%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Suministros",
+   "cpv": [
+    "44221240",
+    "51100000",
+    "44221310"
+   ],
+   "importeSinIva": 69095.6,
+   "plazo": {
+    "fecha": "2026-11-23",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-06",
+   "actualizado": "2026-11-06T09:37:26.433+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854573": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854573",
+   "expediente": "2555/2026",
+   "titulo": "Servicio de soporte, mantenimiento y actualización de la página web del polígono industrial El Campaner",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tp22lG5vBX%2Bzz8fXU2i3eQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "72267000"
+   ],
+   "importeSinIva": 1000,
+   "plazo": {
+    "fecha": "2026-09-25",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-06",
+   "actualizado": "2026-11-06T09:31:57.404+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854689": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854689",
+   "expediente": "921/2026",
+   "titulo": "Servicio de mantenimiento y asistencia de la aplicación e intranet de gestión Línea Verde, utilizadas para la gestión municipal del Ayuntamiento de Segorbe.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aRDM0DnQoh3s%2BnLj3vAg5A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Servicios",
+   "cpv": [
+    "72500000",
+    "72540000"
+   ],
+   "importeSinIva": 3990,
+   "plazo": {
+    "fecha": "2026-10-29",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-10",
+   "actualizado": "2026-11-10T11:16:49.463+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867229": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867229",
+   "expediente": "D211/2026/5",
+   "titulo": "Repavimentaión en caminos corral del Ten, de la Murtera, corral de Sales, d'Artana y dels Terrers por desperfectos tras incendio de julio de 2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WU8WI%2BVlyM%2Fmnwcj%2BxbdTg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Obras",
+   "cpv": [
+    "45233251",
+    "45233222"
+   ],
+   "importeSinIva": 119271.85,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-09",
+   "actualizado": "2026-12-02T11:54:06.363+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867433": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867433",
+   "expediente": "D212/2026/21",
+   "titulo": "Programa CER (captura, esterilización y retorno)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9WkBlqAN%2FkHL1rX3q%2FMAPA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "85200000"
+   ],
+   "importeSinIva": 13388.43,
+   "plazo": {
+    "fecha": "2026-11-23",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-09",
+   "actualizado": "2026-12-02T13:07:03.082+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867531": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867531",
+   "expediente": "D212/2026/19",
+   "titulo": "Contrato del servicio de asistencia, coordinación y ejecución del Plan de Comunicación del PAI-EDIL«Onda RecONecta»",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F6bNxtxMXVYXhk1FZxEyvw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "79416200",
+    "79342200",
+    "79341400",
+    "79415200"
+   ],
+   "importeSinIva": 70247.93,
+   "plazo": {
+    "fecha": "2026-11-24",
+    "hora": "14:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-09",
+   "actualizado": "2026-12-09T13:09:08.950+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867640": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867640",
+   "expediente": "104432/2026",
+   "titulo": "Obras de reforma para enfermería pediátrica, vestuario y sala de reunión en el consultorio médico San Lorenzo",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=z16aUHyyd9SS81gZFETWmA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45453000"
+   ],
+   "importeSinIva": 59638.58,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-09",
+   "actualizado": "2026-12-09T08:58:09.572+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867648": {
@@ -292,6 +2760,176 @@
    "actualizado": "2026-12-14T08:36:22.842+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877367": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877367",
+   "expediente": "1866/2026",
+   "titulo": "Obra de reordenació i millora de l'accessibilitat en l'avinguda de Mossèn Herminio Pérez entre la rotonda de les avingudes del Primer de Maig i de Joaquín Dualde i els carrers de Virgilio Oñate i del País Valencià a Betxí.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Awj18rV5GFE3vLk2DU2Ddg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Betxí",
+   "municipio": "Betxí",
+   "tipo": "Obras",
+   "cpv": [
+    "45233200"
+   ],
+   "importeSinIva": 159162.5,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-10",
+   "actualizado": "2026-12-02T11:10:51.038+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877479": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877479",
+   "expediente": "9483/2026",
+   "titulo": "Obras de Rehabilitación de la Envolvente de la Torre Ballester, obras financiadas por el Plan Provincial de obras y servicios Castellón IMPULSA de la Diputación Provincial de Castellón.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TKsDbhdlnOPIGlsa0Wad%2Bw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Obras",
+   "cpv": [
+    "45454100",
+    "45443000",
+    "45212350"
+   ],
+   "importeSinIva": 275270.8,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-10",
+   "actualizado": "2026-12-04T08:55:36.068+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877507": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877507",
+   "expediente": "7899/2026",
+   "titulo": "Obras de Asfaltado de varias calles de la Costa Norte de Vinaròs",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Whv1pW6xQJUwYTJJ03sHog%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Obras",
+   "cpv": [
+    "45233223"
+   ],
+   "importeSinIva": 427521.3,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-10",
+   "actualizado": "2026-12-04T09:02:48.059+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886985": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886985",
+   "expediente": "3028/2026",
+   "titulo": "Obras de acondicionamiento de varios tramos de caminos rurales del termino municipal de Alcalà de Xivert-Alcossebre",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ugSiqGK%2Fp1S9Hd5zqvq9cg%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Obras",
+   "cpv": [
+    "45233222"
+   ],
+   "importeSinIva": 95059.29,
+   "plazo": {
+    "fecha": "2026-12-01",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-12-10T12:33:18.553+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887051": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887051",
+   "expediente": "10121/2026",
+   "titulo": "Obras de Instalación de Alumbrado exterior con Luminarias Solares en el Sector 1- Costa Sur- Zona Cala Puntal- Fase 1 del municipio de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uhRMHmWadyUkJPJS%2BPS9vg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Obras",
+   "cpv": [
+    "45316100"
+   ],
+   "importeSinIva": 217424.19,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-12-04T08:59:11.543+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887075": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887075",
+   "expediente": "10344/2026",
+   "titulo": "Obras correspondientes a la Fase I del Proyecto de Renovación de Pavimentos Asfálticos y Reparación Estructural de Firme en varias calles de Vinaròs.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lnnMfDmd%2BaVeKgd8LfVV9g%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Obras",
+   "cpv": [
+    "45233223"
+   ],
+   "importeSinIva": 900132.31,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-12-04T09:06:08.262+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887160": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887160",
+   "expediente": "SERV/CONT2026000077",
+   "titulo": "Escoles municipals Nadal, Pasqua i Santa Quiteria 26-27",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OuO4t9WdKbA%2FbjW6njtWLw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Servicios",
+   "cpv": [
+    "85312110"
+   ],
+   "importeSinIva": 32676.17,
+   "plazo": {
+    "fecha": "2026-11-25",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-12-09T11:38:55.012+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887217": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887217",
+   "expediente": "6/2026",
+   "titulo": "Actuaciones en el Complejo Polifuncional de La Llosa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ql15qx7WDTtxseVhcqrkhw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de La Llosa",
+   "municipio": "La Llosa",
+   "tipo": "Obras",
+   "cpv": [
+    "45212000"
+   ],
+   "importeSinIva": 82741.41,
+   "plazo": {
+    "fecha": "2026-12-01",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-11-11T11:41:35.229+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887525": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887525",
    "expediente": "23047/2026",
@@ -311,6 +2949,138 @@
    "estado": "EV",
    "publicado": "2026-11-11",
    "actualizado": "2026-12-14T11:28:53.977+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896686": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896686",
+   "expediente": "C162/26G7909/2026",
+   "titulo": "La contratación del servicio para la tramitación, elaboración, gestión, seguimiento y asesoramiento municipal de cuantos documentos se requiera para la asunción por parte del Ayuntamiento de la gestión directa de la Unidad de Ejecución A-14/16 del Plan General de Burriana, y la obtención y urbanización de los terrenos de la parcela catastral 0673306YK5107S0001EJ destinados a viario.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JRmeOrp3uI5xseVhcqrkhw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Servicios",
+   "cpv": [
+    "71240000",
+    "71410000",
+    "79111000"
+   ],
+   "importeSinIva": 75000,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-12",
+   "actualizado": "2026-12-11T11:26:53.153+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896697": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896697",
+   "expediente": "C35/26G837/2026",
+   "titulo": "El presente Pliego tiene por objeto la contratación del suministro, en régimen de alquiler, de UN VEHÍCULO tipo SUV sin rotular, con destino a los servicios encubiertos del Cuerpo de Policía Local del Ayuntamiento de Burriana.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vdgvMsV6GJDLIx6q1oPaMg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Suministros",
+   "cpv": [
+    "34114200"
+   ],
+   "importeSinIva": 41520,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-12",
+   "actualizado": "2026-12-10T13:43:58.341+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896725": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896725",
+   "expediente": "108756/2026",
+   "titulo": "Obras de remodelación urbana de la Manzana Albinegra, cofinanciadas por el Fondo Europeo de Desarrollo Regional en el Marco del Programa Pluriregional de España para el periodo de Programación 2021-2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FdFyWqAR2Io7u6%2B%2FR7DUoA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45233262"
+   ],
+   "importeSinIva": 1759648.51,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-12",
+   "actualizado": "2026-11-12T14:19:17.018+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896758": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896758",
+   "expediente": "150/2026",
+   "titulo": "Gestión del servicio, consistente en la explotación del BAR POLIDEPORTIVO Y PENSIÓN, (sin piscina), sitos en Matet",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GDlvfK5FnNKExvMJXBMHHQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Matet",
+   "municipio": "Matet",
+   "tipo": "Concesión de servicios",
+   "cpv": [
+    "55100000",
+    "55110000",
+    "55410000"
+   ],
+   "importeSinIva": 3600,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "10:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-12",
+   "actualizado": "2026-11-12T14:08:25.837+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897214": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897214",
+   "expediente": "167/2026",
+   "titulo": "Obra de \"Ampliación del Paseo Tramo Polideportivo-Cementerio\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QWIikmjGY9HECtSnloz%2BZQ%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Matet",
+   "municipio": "Matet",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000"
+   ],
+   "importeSinIva": 123121.57,
+   "plazo": {
+    "fecha": "2026-12-03",
+    "hora": "10:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-12",
+   "actualizado": "2026-11-12T10:00:02.347+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897394": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897394",
+   "expediente": "86/2026",
+   "titulo": "Ejecucion de las obras definidas en el proyecto obras Reforma Integral de la Piscina Municipal de PORTELL DE MORELLA",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0okYMXNasV4l5NjlNci%2BtA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Portell de Morella",
+   "municipio": "Portell de Morella",
+   "tipo": "Obras",
+   "cpv": [
+    "45212212",
+    "45330000",
+    "45310000"
+   ],
+   "importeSinIva": 178313.14,
+   "plazo": {
+    "fecha": "2026-12-01",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-11",
+   "actualizado": "2026-11-11T20:12:07.408+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20905926": {
@@ -338,6 +3108,55 @@
    "actualizado": "2026-12-14T13:34:11.349+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20905961": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20905961",
+   "expediente": "241/2026",
+   "titulo": "Dar servicio de bar en las dependencias municipales con que cuenta al Ayuntamiento anejas a la piscina municipal.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HZ6mM2bKE8XkY6rls5tG9A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Algimia de Almonacid",
+   "municipio": "Algimia de Almonacid",
+   "tipo": "Concesión de servicios",
+   "cpv": [
+    "55100000"
+   ],
+   "importeSinIva": 4000,
+   "plazo": {
+    "fecha": "2026-11-27",
+    "hora": "15:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-13",
+   "actualizado": "2026-11-13T14:40:56.037+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906062": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906062",
+   "expediente": "294/2026",
+   "titulo": "Adecuación de la urbanización y arreglo del vaso de la piscina municipal",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ed6nkQHJdWR70UvEyYJSGw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Vilanova d'Alcolea",
+   "municipio": "Vilanova d'Alcolea",
+   "tipo": "Obras",
+   "cpv": [
+    "45342000",
+    "45111100",
+    "45232121",
+    "45112710",
+    "45421148",
+    "45262500",
+    "45262400",
+    "45262300"
+   ],
+   "importeSinIva": 127758.33,
+   "plazo": {
+    "fecha": "2026-12-03",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-13",
+   "actualizado": "2026-12-09T10:08:09.925+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906475": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906475",
    "expediente": "110270/2026",
@@ -359,10 +3178,53 @@
    "actualizado": "2026-12-14T14:33:48.759+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934526": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934526",
+   "expediente": "454/2026",
+   "titulo": "Suministro de uniformidad y complementos de destinado para el cuerpo de Policía del Ayuntamiento de Nules",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=70JE6ZSQA%2FqdkQsA7ROvsg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Nules",
+   "municipio": "Nules",
+   "tipo": "Suministros",
+   "cpv": [
+    "35811200"
+   ],
+   "importeSinIva": 95867.77,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-17",
+   "actualizado": "2026-12-02T15:01:39.448+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934937": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934937",
+   "expediente": "2025/00014956W",
+   "titulo": "Suministro en instalación de dos saunas secas en piscina municipal Yurema Requena de Vila-real",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9C%2FYUov2UxImMOlAXxDEjw%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Suministros",
+   "cpv": [
+    "44211110",
+    "45310000"
+   ],
+   "importeSinIva": 28000,
+   "plazo": {
+    "fecha": "2026-12-02",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-17",
+   "actualizado": "2026-12-10T13:13:33.718+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935107": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935107",
    "expediente": "166/2026",
-   "titulo": "Ampliación de instalación solar fotovoltaica de autoconsumo colectivo con sistema de  acumulación energética en el municipio de Santa Magdalena de Polpís",
+   "titulo": "Ampliación de instalación solar fotovoltaica de autoconsumo colectivo con sistema de acumulación energética en el municipio de Santa Magdalena de Polpís",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v1VUy8aazCScCF8sV%2BqtYA%3D%3D",
    "organo": "Alcaldía del Ayuntamiento de Santa Magdalena de Pulpis",
    "municipio": "Santa Magdalena de Pulpis",
@@ -378,6 +3240,144 @@
    "estado": "RES",
    "publicado": "2026-11-16",
    "actualizado": "2026-12-14T09:54:02.785+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935208": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935208",
+   "expediente": "887/2026",
+   "titulo": "Excavación arqueológica y consolidación del Cuerpo de Guardia del Castillo de Jérica",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F2LlzCaY4ookJPJS%2BPS9vg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Jérica",
+   "municipio": "Jérica",
+   "tipo": "Obras",
+   "cpv": [
+    "45212350",
+    "45212354",
+    "45212314"
+   ],
+   "importeSinIva": 152382.41,
+   "plazo": {
+    "fecha": "2026-12-06",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-16",
+   "actualizado": "2026-11-16T14:28:36.946+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935275": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935275",
+   "expediente": "2026/00005082N",
+   "titulo": "Servicio de autobús de conexión entre Vila-real y los campus universitarios de la Universitat Jaume I (UJI) y de la universidad CEU-Cardenal Herrera en Castellón",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=34r0gjmL3JKP66GS%2BONYvQ%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Servicios",
+   "cpv": [
+    "60130000"
+   ],
+   "importeSinIva": 34354,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-16",
+   "actualizado": "2026-11-16T13:46:41.574+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935554": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935554",
+   "expediente": "OBR/CONT2026000072",
+   "titulo": "Plan Impulsa. Adecuación de dos zonas verdes: \"DOT.ZVE-108\" y \"ZVE entre Paseo Marítimo y C/ Illes Columbretes\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B1GO9ZyskIvECtSnloz%2BZQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Obras",
+   "cpv": [
+    "45212140",
+    "43325000",
+    "37535200",
+    "45236210"
+   ],
+   "importeSinIva": 160650,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-16",
+   "actualizado": "2026-11-18T09:24:13.003+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935644": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935644",
+   "expediente": "1690/2026",
+   "titulo": "Contrato mixto de suministro, instalación y mantenimiento integral de desfibriladores semiautomáticos (DESA) del Ayuntamiento de Segorbe.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=APowllqNA0G7JOCXkOhcDg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Suministros",
+   "cpv": [
+    "33182100",
+    "50421000"
+   ],
+   "importeSinIva": 15060,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-16",
+   "actualizado": "2026-12-09T10:48:41.935+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957122": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957122",
+   "expediente": "6835/2026",
+   "titulo": "El objeto del contrato es la ejecución de las obras definidas en el Proyecto de terminación de las obras de mejora de infraestructuras en el Polígono Industrial Polar",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZIbTKnDUKpTi0Kd8%2Brcp6w%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Nules",
+   "municipio": "Nules",
+   "tipo": "Obras",
+   "cpv": [
+    "45000000",
+    "34928400",
+    "35120000",
+    "31527200"
+   ],
+   "importeSinIva": 44267.24,
+   "plazo": {
+    "fecha": "2026-12-02",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T15:57:44.564+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957137": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957137",
+   "expediente": "23/2026",
+   "titulo": "La prestación del servicio de redacción del proyecto de las obras de reurbanización de la rotonda norte y entorno del CEIP-5 de Benicarló, así como la dirección de obras , de conformidad con lo dispuesto en el presente pliego y en el pliego de prescripciones técnicas redactado por los servicios técnicos municipales.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pqJ%2FdKrazfVeKgd8LfVV9g%3D%3D",
+   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
+   "municipio": "Benicarló",
+   "tipo": "Servicios",
+   "cpv": [
+    "71000000",
+    "71300000",
+    "71200000",
+    "71421000"
+   ],
+   "importeSinIva": 215094.37,
+   "plazo": {
+    "fecha": "2026-12-24",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T15:41:05.988+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957162": {
@@ -399,6 +3399,140 @@
    "estado": "ADJ",
    "publicado": "2026-11-18",
    "actualizado": "2026-12-14T09:06:49.900+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957167": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957167",
+   "expediente": "468/2026",
+   "titulo": "Construcción espacio cubierto en Recinto Ferial",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3C3DRJPR5ut4zIRvjBVCSw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Artana",
+   "municipio": "Artana",
+   "tipo": "Obras",
+   "cpv": [
+    "45212600",
+    "45261000"
+   ],
+   "importeSinIva": 418162.91,
+   "plazo": {
+    "fecha": "2026-12-03",
+    "hora": "12:00"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-12-01T14:52:20.330+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957286": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957286",
+   "expediente": "959/2026",
+   "titulo": "“REHABILITACIÓN DE LOCAL PARA LOCAL DE USOS MÚLTIPLES. PANORÁMICA SANT JORDI”, de conformidad con el proyecto técnico redactado por el arquitecto Don Miguel Ángel Martínez Campuzano y aprobado por Resolución de Alcaldía núm. 406 de 12 de noviembre de 2026.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=08hKWeQT41M3vLk2DU2Ddg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Sant Jordi",
+   "municipio": "Sant Jordi",
+   "tipo": "Obras",
+   "cpv": [
+    "45211350"
+   ],
+   "importeSinIva": 115664.97,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T22:58:11.978+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957292": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957292",
+   "expediente": "3076/2026",
+   "titulo": "Ejecución de las obras incluidas en el proyecto de asfaltado en zonas urbana de Alcalà de Xivert-Alcossebre",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iAXMyR3SmxJ4zIRvjBVCSw%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Obras",
+   "cpv": [
+    "45233222"
+   ],
+   "importeSinIva": 107438.02,
+   "plazo": {
+    "fecha": "2026-12-10",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-12-11T13:05:42.463+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957391": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957391",
+   "expediente": "1959/2025",
+   "titulo": "Enajenación Cuota Indivisa de Bien Patrimonial \"Plaça Rosa del s Vents\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Gxdv%2BJQIBiPI8aL3PRS10Q%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Les Alqueries",
+   "municipio": "Les Alqueries",
+   "tipo": "Privado",
+   "cpv": [
+    "70100000",
+    "70122000"
+   ],
+   "importeSinIva": 555705.9,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "14:00"
+   },
+   "estado": "PRE",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-11-19T11:50:27.499+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957463": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957463",
+   "expediente": "SERV/CONT2025000114",
+   "titulo": "Servicio de recogida y transporte de residuos sólidos urbanos y gestión y explotación del ecoparque en el término municipal de Almassora",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qZr1IBQSVOycTfjQf3USOg%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Servicios",
+   "cpv": [
+    "90511000",
+    "90513200",
+    "90512000",
+    "90511100",
+    "90511300",
+    "90511400",
+    "90511200"
+   ],
+   "importeSinIva": 17788306.12,
+   "plazo": {
+    "fecha": "2026-12-16",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-12-02T11:23:56.366+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957930": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957930",
+   "expediente": "929/2026",
+   "titulo": "El objeto del contrato consiste en la ejecución de las obras correspondientes al “PROYECTO BÁSICO Y EJECUCIÓN TANATORIO”, de conformidad con el proyecto técnico redactado por el arquitecto Don Miguel Ángel Martínez Campuzano y aprobado por Resolución de Alcaldía núm. 340/2026 de 21/09/2026 y con informe de supervisión favorable de la OTAM de la Diputación de Castellón de fecha 24/09/2026.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zYttMGZJ%2BqvkY6rls5tG9A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Sant Jordi",
+   "municipio": "Sant Jordi",
+   "tipo": "Obras",
+   "cpv": [
+    "45215000"
+   ],
+   "importeSinIva": 135851.02,
+   "plazo": {
+    "fecha": "2026-12-08",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-18",
+   "actualizado": "2026-11-18T13:34:44.988+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20958374": {
@@ -424,6 +3558,75 @@
    "actualizado": "2026-12-11T14:25:38.601+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967909": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967909",
+   "expediente": "JGL-SUMIN/2026000052",
+   "titulo": "Contrato suministro de productos de alimentación y limpieza Centro de Día de personas dependientes \"Hogar Sagrada Familia\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3IJT8ZYavu99Zh%2FyRJgM8w%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Suministros",
+   "cpv": [
+    "15100000",
+    "39831300",
+    "15820000",
+    "15870000",
+    "15930000",
+    "24960000",
+    "33711100",
+    "39831240",
+    "15200000",
+    "15800000",
+    "15840000",
+    "15982000",
+    "15982100",
+    "15400000",
+    "15850000",
+    "15900000",
+    "24300000",
+    "33761000",
+    "39222110",
+    "39831600",
+    "39832000",
+    "15871000",
+    "24400000",
+    "24452000",
+    "39200000",
+    "15500000",
+    "15600000",
+    "33764000",
+    "39831220",
+    "15830000",
+    "33763000",
+    "15250000",
+    "15860000",
+    "15890000",
+    "15981000",
+    "19640000",
+    "24455000",
+    "33700000",
+    "33711110",
+    "33711900",
+    "33721200",
+    "39224000",
+    "15892000",
+    "24313320",
+    "39811100",
+    "39830000",
+    "39831200",
+    "15300000",
+    "15810000"
+   ],
+   "importeSinIva": 47923.84,
+   "plazo": {
+    "fecha": "2026-12-24",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-20",
+   "actualizado": "2026-11-20T11:16:06.990+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967932": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967932",
    "expediente": "1326/2026",
@@ -445,6 +3648,301 @@
    "actualizado": "2026-12-14T11:31:38.080+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20968116": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20968116",
+   "expediente": "3198/2026",
+   "titulo": "Obras de mejora de la red de saneamiento en un tramo de la calle Peñaventosa de Alcossebre",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LN1PR1XuhxGP66GS%2BONYvQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Obras",
+   "cpv": [
+    "45232410"
+   ],
+   "importeSinIva": 51239.57,
+   "plazo": {
+    "fecha": "2026-12-04",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-20",
+   "actualizado": "2026-12-09T14:27:06.566+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20968287": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20968287",
+   "expediente": "1959/2026",
+   "titulo": "Enajenación Cuota Indivisa de Bien Patrimonial \"Plaça Rosa del Vents\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LWJgS2qf67GKeVWTb9Scog%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Les Alqueries",
+   "municipio": "Les Alqueries",
+   "tipo": "Privado",
+   "cpv": [
+    "70100000",
+    "70122000"
+   ],
+   "importeSinIva": 555705.9,
+   "plazo": {
+    "fecha": "2026-12-14",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-19",
+   "actualizado": "2026-12-07T09:08:01.877+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982974": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982974",
+   "expediente": "82045/2026",
+   "titulo": "La adquisición y suministro de trajes de gala para el personal músico de la Banda Municipal de Castelló",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8V8atWQ9Aj43vLk2DU2Ddg%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "18100000"
+   ],
+   "importeSinIva": 26340,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-23",
+   "actualizado": "2026-12-09T17:16:25.785+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983374": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983374",
+   "expediente": "439/2026",
+   "titulo": "Reparación Torre Campanario",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AtmIjHoBXs96nTs9LZ9RhQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Teresa",
+   "municipio": "Teresa",
+   "tipo": "Obras",
+   "cpv": [
+    "45212360"
+   ],
+   "importeSinIva": 43388.85,
+   "plazo": {
+    "fecha": "2026-10-26",
+    "hora": "13:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-23",
+   "actualizado": "2026-11-23T09:33:20.805+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983462": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983462",
+   "expediente": "99785/2026",
+   "titulo": "Servicio de gestión de Puntos de prevención de agresiones sexistas en las fiestas locales del municipio en 2027 y 2028.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KnNHIEfluo59Zh%2FyRJgM8w%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "85320000"
+   ],
+   "importeSinIva": 55041.32,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-22",
+   "actualizado": "2026-12-09T17:20:42.143+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007944": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007944",
+   "expediente": "544/2026",
+   "titulo": "Otorgamiento de la autorización demanial, en régimen de concurrencia, con destino a la instalación y explotación de FOOD TRUCKS durante la celebración de la Feria y Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fN48EO%2BWCcq5HQrHoP3G5A%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "79952000",
+    "55410000",
+    "79953000",
+    "79956000"
+   ],
+   "importeSinIva": 25000,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:59:20.231+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007945": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007945",
+   "expediente": "543/2026",
+   "titulo": "Otorgamiento de la autorización demanial, en régimen de concurrencia, con destina a la instalación y explotación de la \"FERIA TEMÁTICA TAURINA\" durante la celebración de la Feria y Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fqS3oiTFwvcXhk1FZxEyvw%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "79952000",
+    "55410000",
+    "79953000",
+    "79956000"
+   ],
+   "importeSinIva": 7500,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:55:33.092+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007952": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007952",
+   "expediente": "542/2026",
+   "titulo": "Otorgamiento de la autorización demanial, en régimen de concurrencia, con destino a la instalación y explotación del MESÓN DE DEGUSTACIÓN DE CERVEZAS Y TAPAS durante la celebración de la Feria y Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kDc5voAb4%2FmopEMYCmrbmw%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "79952000",
+    "79953000",
+    "79956000",
+    "55410000"
+   ],
+   "importeSinIva": 30000,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:50:54.240+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007967": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007967",
+   "expediente": "541/2026",
+   "titulo": "Otorgamiento de la autorización demanial, en régimen de concurrencia, con destino a la instalación y explotación del MESÓN DE TEMÁTICA VINÍCOLA durante la celebración de la Feria y Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Xef792kHkSHgL1BHd3qjQA%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "79952000",
+    "79953000",
+    "79956000",
+    "55410000"
+   ],
+   "importeSinIva": 10000,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:44:55.334+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007979": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007979",
+   "expediente": "601/2026",
+   "titulo": "Pavimentado y renovación red instalaciones de la plaza Constitución",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Zx1UAYhJEyzi0Kd8%2Brcp6w%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Villafranca del Cid",
+   "municipio": "Villafranca del Cid",
+   "tipo": "Obras",
+   "cpv": [
+    "45233252",
+    "45316100",
+    "45112710",
+    "45232150",
+    "45233293",
+    "45232400",
+    "45232410"
+   ],
+   "importeSinIva": 190898.49,
+   "plazo": {
+    "fecha": "2026-12-16",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-12-09T13:03:34.114+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007981": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007981",
+   "expediente": "540/2026",
+   "titulo": "Otorgamiento de la autorización demanial, en régimen de concurrencia, con destino a la instalación y explotación de un MERCADO ARTESANAL durante la celebración de la Feria y Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2TxAcqvQ6fvIGlsa0Wad%2Bw%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "79952000",
+    "79953000",
+    "79956000",
+    "55410000"
+   ],
+   "importeSinIva": 160000,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:37:35.934+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008022": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008022",
+   "expediente": "127806/2025",
+   "titulo": "Enajenación mediante concurso público de cuatro parcelas con condición de solar integrantes del Patrimonio Público del suelo del Ayuntamiento de Castellón de la Plana destinadas a la promoción y construcción de viviendas de protección pública.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oDkuqXAzkh2KeVWTb9Scog%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Privado",
+   "cpv": [
+    "70123100"
+   ],
+   "importeSinIva": 4376134.71,
+   "plazo": {
+    "fecha": "2027-01-25",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T14:17:54.461+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008029": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008029",
+   "expediente": "104837/2026",
+   "titulo": "Obras de ampliación del campo de futbol de césped artificial de las instalaciones deportivas del Parque Mérida de Castellón.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p8n3SSD6gbzzAq95uGTrDQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45212200"
+   ],
+   "importeSinIva": 484182.75,
+   "plazo": {
+    "fecha": "2026-12-22",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-27T09:12:55.724+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008116": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008116",
    "expediente": "2123/2026",
@@ -464,6 +3962,27 @@
    "estado": "PUB",
    "publicado": "2026-11-26",
    "actualizado": "2026-12-14T14:14:00.264+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008183": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008183",
+   "expediente": "3219/2026",
+   "titulo": "servicio de retirada de vehículos de la vía pública mediante grúa en el término municipal de Alcalà de Xivert",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8ARElxaF8OB6nTs9LZ9RhQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "50118110"
+   ],
+   "importeSinIva": 19950,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T12:57:46.351+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008258": {
@@ -491,6 +4010,412 @@
    "actualizado": "2026-12-14T14:21:12.064+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008268": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008268",
+   "expediente": "3270/2026",
+   "titulo": "Obras de mejora de accesibilidad peatonal en pasos de peatones, aceras y alcorques, en varios puntos del término municipal de Alcalá de Xivert",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ggQugLWddOPVGIpKDxgsAQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Obras",
+   "cpv": [
+    "45233140",
+    "45233200"
+   ],
+   "importeSinIva": 93388.43,
+   "plazo": {
+    "fecha": "2026-12-16",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-12-04T09:39:40.020+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008429": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008429",
+   "expediente": "2290/2026",
+   "titulo": "Servicio de limpieza para el CEIP Ntra. Sra. del Buen Suceso de Cabanes y los edificios municipales de La Ribera de Cabanes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QIajgOkecNtWhbmkna2nXQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Servicios",
+   "cpv": [
+    "90911200"
+   ],
+   "importeSinIva": 99934.12,
+   "plazo": {
+    "fecha": "2026-12-31",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T10:14:18.052+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008496": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008496",
+   "expediente": "P1-2026",
+   "titulo": "Autorización demanial a que se ajustará el uso común especial de ocupación de la vía pública para la explotación de servicio de tren turístico en el municipio de Oropesa del Mar",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y0WEy6S9YLl9Zh%2FyRJgM8w%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Oropesa del Mar",
+   "municipio": "Oropesa del Mar",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "60140000"
+   ],
+   "importeSinIva": 38720,
+   "plazo": {
+    "fecha": "2027-01-13",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-27T10:38:27.590+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008600": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008600",
+   "expediente": "SUMIN/CONT2026000074 (75/2026/CNT)",
+   "titulo": "SDA de combustible (Categoría 7): para vehículos ayuntamiento de Almassora",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5mhrMoXM2ojmnwcj%2BxbdTg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Suministros",
+   "cpv": [
+    "44000000",
+    "09100000"
+   ],
+   "importeSinIva": 30000,
+   "plazo": {
+    "fecha": "2026-10-02",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-26",
+   "actualizado": "2026-11-26T07:58:48.744+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008629": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008629",
+   "expediente": "1532/2026",
+   "titulo": "gestion de nominas y seguros sociales",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Fv7eh2jZcUBWhbmkna2nXQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Vall d'Alba",
+   "municipio": "Vall d'Alba",
+   "tipo": "Servicios",
+   "cpv": [
+    "79211110"
+   ],
+   "importeSinIva": 34056,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-25",
+   "actualizado": "2026-11-25T21:46:12.668+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008947": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008947",
+   "expediente": "2697/2026",
+   "titulo": "Adquisición directa del inmueble sito en Araia, polígono 36, parcela 150.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TduOjNtIjZeHCIsjvJ3rhQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Patrimonial",
+   "cpv": [
+    "70121200"
+   ],
+   "importeSinIva": 8143.09,
+   "plazo": {
+    "fecha": "2026-11-03",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-25",
+   "actualizado": "2026-11-25T12:25:45.199+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009516": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009516",
+   "expediente": "115909/2026",
+   "titulo": "Servicio de estudio y seguimiento de fauna invertebrada en las acciones Tipo B del Proyecto Castellón Naturaleza en Red que cuenta con el apoyo de la Fundación Biodiversidad del Ministerio para la Transición Ecológica y el Reto Demográfico financiado por la Unión Europea mediante la convocatoria de Ayudas FEDER para el impulso de la renaturalización",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=14PF7%2BUAWjfXOjazN1Dw9Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "73110000"
+   ],
+   "importeSinIva": 18000,
+   "plazo": {
+    "fecha": "2026-12-09",
+    "hora": "23:59"
+   },
+   "estado": "EV",
+   "publicado": "2026-11-24",
+   "actualizado": "2026-12-11T13:59:11.707+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017567": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017567",
+   "expediente": "961/2026",
+   "titulo": "El objeto del contrato consiste en la ejecución de las obras correspondientes a la “REHABILITACIÓN DE LOCAL PARA CONSULTORIO AUXILIAR. PANORÁMICA SANT JORDI”, de conformidad con el proyecto técnico redactado por el arquitecto Don Miguel Ángel Martínez Campuzano",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nnNBe3DIxy5t5r0ngvMetA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Sant Jordi",
+   "municipio": "Sant Jordi",
+   "tipo": "Obras",
+   "cpv": [
+    "45215100"
+   ],
+   "importeSinIva": 63430.01,
+   "plazo": {
+    "fecha": "2026-12-15",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-27",
+   "actualizado": "2026-11-27T14:01:25.600+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017884": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017884",
+   "expediente": "1679/2026",
+   "titulo": "Adquisición de un bien inmueble, que cuente con en espacio adecuado para ser acondicionado como unidad de respiro y otros usos de interés municipal",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3erLH8h0MbfpxJFXpLZ%2B2A%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Sant Joan de Moró",
+   "municipio": "Sant Joan de Moró",
+   "tipo": "Patrimonial",
+   "cpv": [],
+   "importeSinIva": 78500,
+   "plazo": {
+    "fecha": "2026-12-07",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-27",
+   "actualizado": "2026-11-27T11:00:38.960+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018103": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21018103",
+   "expediente": "29185/2026",
+   "titulo": "Adquisición por compra de un vehículo tipo furgón de atestados con destino a la Policía Local del Ayuntamiento de Benicàssim.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BqpHC8a2grw4NavIWzMcHA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "34114200"
+   ],
+   "importeSinIva": 66115.7,
+   "plazo": {
+    "fecha": "2026-12-14",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-27",
+   "actualizado": "2026-11-27T08:40:38.634+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025112": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025112",
+   "expediente": "C152/26G7283/2026",
+   "titulo": "Constituye el objeto de este Pliego la contratación de una Plataforma de Administración Electrónica para el Ayuntamiento de Burriana, su puesta en servicio, mantenimiento y servicio técnico.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aZuTt15mjih%2FR5QFTlaM4A%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Servicios",
+   "cpv": [
+    "72000000"
+   ],
+   "importeSinIva": 752000,
+   "plazo": {
+    "fecha": "2026-12-28",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-28",
+   "actualizado": "2026-11-30T09:00:00.000+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025400": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025400",
+   "expediente": "16164/2026-1",
+   "titulo": "Servicio de ayuda a domicilio del Ayuntamiento de Castelló de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ttJyBl5YfAfi0Kd8%2Brcp6w%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "85000000",
+    "85300000"
+   ],
+   "importeSinIva": 6056182.86,
+   "plazo": {
+    "fecha": "2026-12-28",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-11-29",
+   "actualizado": "2026-11-30T09:00:00.000+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027443": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027443",
+   "expediente": "SERV/CONT2026000081 (83/2026/CNT)",
+   "titulo": "SDA: Seguro de responsabilidad civil de la corporación municipal y personal al servicio del Ayuntamiento (categoría 3 servicios)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mBaEDj1XMb7zAq95uGTrDQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Servicios",
+   "cpv": [
+    "92312100",
+    "66510000"
+   ],
+   "importeSinIva": 3500,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-30",
+   "actualizado": "2026-11-30T09:13:42.912+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027455": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027455",
+   "expediente": "SERV/CONT2026000079 (81/2026/CNT)",
+   "titulo": "SDA: Seguro de accidentes y vida de la corporación municipal (categoría 3 servicios)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jWtW917vekHVGIpKDxgsAQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Servicios",
+   "cpv": [
+    "92312100",
+    "66510000"
+   ],
+   "importeSinIva": 2000,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-30",
+   "actualizado": "2026-11-30T08:58:36.025+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027459": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027459",
+   "expediente": "SERV/CONT2026000082 (80/2026/CNT)",
+   "titulo": "SDA: Seguro de responsabilidad civil profesional (arquitectos, ingenieros) del Ayuntamiento de Almassora",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iptGzIQ4vOHzAq95uGTrDQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Servicios",
+   "cpv": [
+    "92312100",
+    "66510000"
+   ],
+   "importeSinIva": 4500,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-11-30",
+   "actualizado": "2026-11-30T08:49:10.949+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035201": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035201",
+   "expediente": "JGL-SUMIN/2026000053",
+   "titulo": "Contrato de suministro mediante alquiler, montaje y desmontaje de casetas de madera para la celebración de la Feria de Navidad 2026, a adjudicar mediante procedimiento negociado sin publicidad.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IaT4gPw3TJAadbH3CysQuQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Suministros",
+   "cpv": [
+    "39154100",
+    "39154000"
+   ],
+   "importeSinIva": 20328,
+   "plazo": {
+    "fecha": "2026-11-30",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T13:45:12.422+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035300": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035300",
+   "expediente": "D212/2026/23",
+   "titulo": "Menjar a casa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vTDJ70Hz%2BRUl5NjlNci%2BtA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "55521100",
+    "55521200"
+   ],
+   "importeSinIva": 77525,
+   "plazo": {
+    "fecha": "2026-12-16",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-01",
+   "actualizado": "2026-12-01T13:57:22.459+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035517": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035517",
+   "expediente": "17080/2026",
+   "titulo": "Suministro en formato SaaS de una aplicación de gestión de nómina del Ayuntamiento de Benicàssim",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sGFWNXKcIaScTfjQf3USOg%3D%3D",
+   "organo": "Junta de Gobierno Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "48900000"
+   ],
+   "importeSinIva": 96000,
+   "plazo": {
+    "fecha": "2026-11-04",
+    "hora": "14:00"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-12-01",
+   "actualizado": "2026-12-01T11:41:54.198+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035524": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035524",
+   "expediente": "77433/2026",
+   "titulo": "Servicio de mantenimiento y soporte técnico de la aplicación informática Editran, para el envío de ficheros de pagos o traspasos a las entidades de crédito en el Ayuntamiento de Castelló de la Plana y sus Organismos Autónomos",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C9WXu1KBKOhJ8Trn0ZPzLw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "72267000",
+    "72540000"
+   ],
+   "importeSinIva": 13500,
+   "plazo": {
+    "fecha": "2026-11-17",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T12:28:25.360+01:00",
+   "visto": "2026-12-15"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035664": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035664",
    "expediente": "8504/2026",
@@ -516,6 +4441,534 @@
    "estado": "PUB",
    "publicado": "2026-12-01",
    "actualizado": "2026-12-14T14:08:34.724+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21044581": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21044581",
+   "expediente": "365/2026",
+   "titulo": "Servicio de actualización, mantenimiento y gestión de los portales WEB del Patronato Municipal de Turismo",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3dLr%2BhbNaZGqb7rCcv76BA%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Turismo del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "72420000",
+    "72413000",
+    "72415000",
+    "72267000"
+   ],
+   "importeSinIva": 39000,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T14:50:06.016+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21044617": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21044617",
+   "expediente": "3300/2026",
+   "titulo": "Servicio de seguimiento, control, captura y recogida de jabalíes en el término municipal de Alcalà de Xivert",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OwOZqpWkxS6Izo3LHNPGcQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "90922000",
+    "77610000",
+    "90721800"
+   ],
+   "importeSinIva": 16528.93,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T14:30:54.199+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045049": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045049",
+   "expediente": "7534/2026",
+   "titulo": "Suministro de Licencias de Software de Microsoft.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7BT8sMNRzn970UvEyYJSGw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Suministros",
+   "cpv": [
+    "48000000"
+   ],
+   "importeSinIva": 22917.6,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T10:33:39.348+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045151": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045151",
+   "expediente": "2297/2026",
+   "titulo": "Contratación del suministro, implantación, mantenimiento y gestión remota de una plataforma de seguridad perimetral.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kUFHLHmdoNk7u6%2B%2FR7DUoA%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Vinarós",
+   "municipio": "Vinaròs",
+   "tipo": "Suministros",
+   "cpv": [
+    "32420000",
+    "72315000",
+    "48000000",
+    "50312000"
+   ],
+   "importeSinIva": 99993.56,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T09:41:30.893+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045169": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045169",
+   "expediente": "2168/2026",
+   "titulo": "Contratación del alquiler de carrozas para las cabalgatas de los Reyes Magos que se celebrarán en Segorbe y en la pedanía de Peñalba el 5 de enero de 2027, conforme a lo establecido en los pliegos.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ponIFzWN%2BtYIYE3ZiZ%2BxmQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Suministros",
+   "cpv": [
+    "34223000",
+    "39298900",
+    "34224000"
+   ],
+   "importeSinIva": 12760,
+   "plazo": {
+    "fecha": "2026-12-16",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-02",
+   "actualizado": "2026-12-02T09:27:08.626+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061523": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061523",
+   "expediente": "436/2026",
+   "titulo": "Servicio de consultoría y asistencia en materia de ingeniería industrial",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vqmTBAXlycm9Hd5zqvq9cg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Alfondeguilla",
+   "municipio": "Alfondeguilla",
+   "tipo": "Servicios",
+   "cpv": [
+    "71318000",
+    "71300000"
+   ],
+   "importeSinIva": 4263.06,
+   "plazo": {
+    "fecha": "2026-12-22",
+    "hora": "10:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T18:52:12.056+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061620": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061620",
+   "expediente": "2379/2026",
+   "titulo": "Contrato de servicios para la defensa jurídica, representación procesal y asesoramiento jurídico del Ayuntamiento de Borriol.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DBeAATq5w5M36J9Lctlsuw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Borriol",
+   "municipio": "Borriol",
+   "tipo": "Servicios",
+   "cpv": [
+    "79100000",
+    "79110000"
+   ],
+   "importeSinIva": 38181.82,
+   "plazo": {
+    "fecha": "2026-12-21",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T14:33:12.582+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061941": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061941",
+   "expediente": "2500/2026",
+   "titulo": "Realización de las obras de mejora, modernización y dotación de infraestructuras y servicios en el polígono industrial Avda. Mediterráneo. Tramo acceso desde A-23 de Segorbe",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UnTPTR9dfNm8ebB%2FXTwy0A%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Obras",
+   "cpv": [
+    "45233140"
+   ],
+   "importeSinIva": 226446.28,
+   "plazo": {
+    "fecha": "2026-12-02",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T12:06:55.140+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061957": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061957",
+   "expediente": "108891/2026",
+   "titulo": "Arrendamiento sin opción de compra de cuarenta y dos vehículos nuevos totalmente equipados con destino a la Policía Local y los/las agentes de movilidad del Excmo. Ayuntamiento de Castellón de la Plana, dividido en nueve lotes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vj4aYD6U%2BIiTylGzYmBF9Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "34114200"
+   ],
+   "importeSinIva": 2366400,
+   "plazo": {
+    "fecha": "2027-01-04",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T11:56:25.102+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061987": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061987",
+   "expediente": "323/2026",
+   "titulo": "Modificación de la iluminación del campo municipal de futbol de Rossell",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qDefz%2BtlZFQmMOlAXxDEjw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Rossell",
+   "municipio": "Rossell",
+   "tipo": "Obras",
+   "cpv": [
+    "45316000",
+    "45316100"
+   ],
+   "importeSinIva": 85950.41,
+   "plazo": {
+    "fecha": "2026-12-23",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-03",
+   "actualizado": "2026-12-04T11:34:14.338+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062026": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062026",
+   "expediente": "JGL-OBR/2026000054",
+   "titulo": "Obras Edificant CEIP l'Assumpció; obras de construcción de vestidor y gimnasio en el patio de deportes (está ubicado fuera del centro), mejora de patio de primaria, mejora de las condiciones de seguridad en caso de incendio y de seguridad de utilización y accesibilidad en el edificio de infantil y otros.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yb1sIopRRXpt5r0ngvMetA%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
+   "municipio": "La Vall d'Uixó",
+   "tipo": "Obras",
+   "cpv": [
+    "45214000"
+   ],
+   "importeSinIva": 1643898.09,
+   "plazo": {
+    "fecha": "2026-12-30",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T11:04:23.197+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062218": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062218",
+   "expediente": "123661/2026",
+   "titulo": "Servicio de revisión y actualización del Mapa Estratégico de Ruido de la ciudad de Castelló de la Plana, Quinta Fase de la Directiva 2002/49/CE",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=U4zpWDrCBzZ4zIRvjBVCSw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "71313100"
+   ],
+   "importeSinIva": 24793.39,
+   "plazo": {
+    "fecha": "2026-12-21",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T09:31:34.760+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062303": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062303",
+   "expediente": "898/2026",
+   "titulo": "Rehabilitación de la piscina municipal de Les Coves de Vinroma",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0OV2IyHv%2BIWGCFcHcNGIlQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Les Coves de Vinromà",
+   "municipio": "Les Coves de Vinromà",
+   "tipo": "Obras",
+   "cpv": [
+    "45212200"
+   ],
+   "importeSinIva": 235025.01,
+   "plazo": {
+    "fecha": "2026-12-23",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-03",
+   "actualizado": "2026-12-04T08:44:49.505+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062915": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062915",
+   "expediente": "176/2026",
+   "titulo": "Ejecución de las obras correspondientes al proyecto Reforma del Consultorio médico auxiliar municipal de Rossell.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ej7E0agnRQE4NavIWzMcHA%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Rossell",
+   "municipio": "Rossell",
+   "tipo": "Obras",
+   "cpv": [
+    "45215100",
+    "45200000"
+   ],
+   "importeSinIva": 166050.67,
+   "plazo": {
+    "fecha": "2026-12-23",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-03",
+   "actualizado": "2026-12-03T10:15:32.718+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21070296": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21070296",
+   "expediente": "2026/00025519G",
+   "titulo": "Contratar los servicios para trasladar a la nube las aplicaciones TAO que se utilizan en el Ayuntamiento de Vila-real",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YQUh%2B3d7otiHCIsjvJ3rhQ%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Servicios",
+   "cpv": [
+    "72514100",
+    "72265000",
+    "72320000",
+    "80533100",
+    "72910000",
+    "72250000",
+    "72540000",
+    "64210000",
+    "72317000"
+   ],
+   "importeSinIva": 497000.04,
+   "plazo": {
+    "fecha": "2026-12-11",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-12-04",
+   "actualizado": "2026-12-04T21:44:56.914+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077001": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077001",
+   "expediente": "D212/2026/7",
+   "titulo": "El contrato de un Sistema de Gestión de Documentos Electrónicos de Archivo tiene por objeto la contratación de los servicios de mantenimiento, actualización y asistencia técnica SaaS y uso de la plataforma ODILO A3W-AE, además de ofrecer un conjunto de servicios de configuración de la aplicación y formación especializada",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ano0IElzrKQzjChw4z%2FXvw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "72512000"
+   ],
+   "importeSinIva": 22291.72,
+   "plazo": {
+    "fecha": "2026-10-19",
+    "hora": "14:00"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-12-07",
+   "actualizado": "2026-12-07T11:57:11.816+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077042": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077042",
+   "expediente": "28671/2026",
+   "titulo": "Contrato mixto suministro y servicios relativo a Suministro e instalacion material de gimnasia artística : suelo practicable 14X14 m, foso y trampolín en el pabellón de Deportes del Ayuntamiento de Benicàssim",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pbXBd3dqf53i0Kd8%2Brcp6w%3D%3D",
+   "organo": "Junta de Gobierno Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Suministros",
+   "cpv": [
+    "37420000"
+   ],
+   "importeSinIva": 113936,
+   "plazo": {
+    "fecha": "2026-12-22",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-07",
+   "actualizado": "2026-12-07T09:46:24.805+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088178": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088178",
+   "expediente": "2026/00025518A",
+   "titulo": "Contratación del mantenimiento del cortafuegos fortigate para el Ayuntamiento de Vila-real",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B4iWMnb4lII4NavIWzMcHA%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Servicios",
+   "cpv": [
+    "50324100"
+   ],
+   "importeSinIva": 30750,
+   "plazo": {
+    "fecha": "2026-12-24",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-10",
+   "actualizado": "2026-12-10T10:11:53.010+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088275": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088275",
+   "expediente": "SUMIN/CONT2026000076 (77/2026/CNT)",
+   "titulo": "SDA Suministro (categoría 8.ª): de uniformidad para policía local del 01-12-2026 al 30-11-2027",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WHfZdLx06KWLAncw3qdZkA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Almassora",
+   "municipio": "Almassora",
+   "tipo": "Suministros",
+   "cpv": [
+    "44000000",
+    "18000000"
+   ],
+   "importeSinIva": 37000,
+   "plazo": {
+    "fecha": "2026-11-16",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-12-10",
+   "actualizado": "2026-12-10T09:17:33.071+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088451": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088451",
+   "expediente": "353/2026",
+   "titulo": "Ejecución de obras para la instalación de \"Red de abastecimiento y saneamiento en zona pallises\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qL1ztfYy6fbLIx6q1oPaMg%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Castellfort",
+   "municipio": "Castellfort",
+   "tipo": "Obras",
+   "cpv": [
+    "45232150",
+    "45232400"
+   ],
+   "importeSinIva": 54997.6,
+   "plazo": {
+    "fecha": "2026-12-30",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-09",
+   "actualizado": "2026-12-09T15:46:55.080+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088491": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088491",
+   "expediente": "350/2026",
+   "titulo": "\"Ejecución de Aseos y Almacén en área deportiva\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZnlXiJWe5G7i0Kd8%2Brcp6w%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Castellfort",
+   "municipio": "Castellfort",
+   "tipo": "Obras",
+   "cpv": [
+    "45212200"
+   ],
+   "importeSinIva": 92147.7,
+   "plazo": {
+    "fecha": "2026-12-30",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-09",
+   "actualizado": "2026-12-09T14:48:45.354+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088963": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088963",
+   "expediente": "3400/2026",
+   "titulo": "Servicio de captura, esterilización, tratamiento y control de colonias felinas",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YKxxt3yx0q%2FjHF5qKI4aaw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Servicios",
+   "cpv": [
+    "85200000"
+   ],
+   "importeSinIva": 19008.26,
+   "plazo": {
+    "fecha": "2026-12-24",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-09",
+   "actualizado": "2026-12-09T08:21:49.344+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088994": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088994",
+   "expediente": "228/2026",
+   "titulo": "Servicio de Unidad de Conciliación Familiar",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WlIQtFEnVA3I8aL3PRS10Q%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Gaibiel",
+   "municipio": "Gaibiel",
+   "tipo": "Servicios",
+   "cpv": [
+    "80110000"
+   ],
+   "importeSinIva": 28000,
+   "plazo": {
+    "fecha": "2026-12-23",
+    "hora": "10:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-07",
+   "actualizado": "2026-12-07T21:03:58.382+01:00",
+   "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098029": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098029",
+   "expediente": "30313/2026",
+   "titulo": "Servicio de visitas guiadas de municipio de Benicàssim",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KnOXD9qEWrLzAq95uGTrDQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Benicàssim",
+   "municipio": "Benicàssim",
+   "tipo": "Servicios",
+   "cpv": [
+    "63514000"
+   ],
+   "importeSinIva": 22910,
+   "plazo": {
+    "fecha": "2026-12-28",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-11",
+   "actualizado": "2026-12-11T12:47:19.141+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105490": {
@@ -609,7 +5062,7 @@
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111358": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111358",
    "expediente": "2025/00000133Y",
-   "titulo": "La concesión del uso privativo de un local propiedad del Ayuntamiento de Peñíscola de 180 m², ubicado en la planta baja del Centro Social, para la explotación de una cafetería para uso exclusivo de jubilados y pensionistas, y cónyuges y familiares&#xD;",
+   "titulo": "La concesión del uso privativo de un local propiedad del Ayuntamiento de Peñíscola de 180 m², ubicado en la planta baja del Centro Social, para la explotación de una cafetería para uso exclusivo de jubilados y pensionistas, y cónyuges y familiares",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tx4Re1lQG7H5Rey58Yagpg%3D%3D",
    "organo": "Alcaldía del Ayuntamiento de Peñíscola",
    "municipio": "Peñíscola",
@@ -617,7 +5070,6 @@
    "cpv": [
     "55410000"
    ],
-   "importeSinIva": 0,
    "plazo": {
     "fecha": "2026-12-29",
     "hora": "23:59"
@@ -695,10 +5147,10 @@
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111488": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111488",
    "expediente": "547/2026",
-   "titulo": "Contratación del espectáculo NIT MÀGICA para su realización  el martes 2 de marzo de 2027 durante las Fiestas de la Magdalena 2027, con la empresa XARXA TEATRE, S.L.",
+   "titulo": "Contratación del espectáculo NIT MÀGICA para su realización el martes 2 de marzo de 2027 durante las Fiestas de la Magdalena 2027, con la empresa XARXA TEATRE, S.L.",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X0WPciolRxTkY6rls5tG9A%3D%3D",
    "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
-   "municipio": "Castellón",
+   "municipio": "Castellón de la Plana",
    "tipo": "Privado",
    "cpv": [
     "92312000",
@@ -717,7 +5169,7 @@
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111550": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111550",
    "expediente": "3031/2026",
-   "titulo": "Contrato del servicio de actividades deportivas «Les Alqueries en Forma»,",
+   "titulo": "Contrato del servicio de actividades deportivas «Les Alqueries en Forma»",
    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5iORC5GxoziFlFRHfEzEaw%3D%3D",
    "organo": "Junta de Gobierno del Ayuntamiento de Alquerías del Niño Perdido",
    "municipio": "Alquerías del Niño Perdido",
@@ -738,5 +5190,6 @@
   }
  },
  "leidoHasta": "2026-12-14T20:09:30.324+01:00",
- "generado": "2026-12-15T21:13:20.545Z"
+ "generado": "2026-12-15T21:22:20.098Z",
+ "relleno": true
 }
