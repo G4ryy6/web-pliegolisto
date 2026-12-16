@@ -6,11 +6,11 @@ const WEB3FORMS_KEY = '24df0461-f2f0-4568-a542-40cf03568664';
 // Enlaces de pago de Stripe (Payment Links). Mientras estén vacíos, los botones
 // llevan al formulario. Pega aquí los enlaces https://buy.stripe.com/... cuando existan.
 const PAGOS = {
-  alertas: '',
-  pro: '',
+  alertas: 'https://buy.stripe.com/4gM9AUebN1I952k5Q50x200',
+  pro: 'https://buy.stripe.com/cNi14o5Fh2MdeCU0vL0x201',
 };
 // Portal de clientes de Stripe (facturas, tarjeta y bajas): https://billing.stripe.com/p/login/...
-const PORTAL = '';
+const PORTAL = 'https://billing.stripe.com/p/login/4gM9AUebN1I952k5Q50x200';
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
