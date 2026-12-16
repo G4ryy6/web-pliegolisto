@@ -57,6 +57,12 @@ jobs:
             exit 0
           fi
           git commit -m "Concursos del $(TZ=Europe/Madrid date +%d/%m/%Y)"
-          git push
+          # Si mientras tanto alguien ha subido algo a main (por ejemplo, una fusión),
+          # se pone este commit encima y se reintenta en vez de fallar.
+          for i in 1 2 3; do
+            git push && break
+            [ "$i" = 3 ] && exit 1
+            git pull --rebase -X theirs origin main
+          done
           # Pedir a GitHub Pages que publique (por si el push del bot no lo dispara).
           gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
