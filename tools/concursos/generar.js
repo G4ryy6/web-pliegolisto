@@ -50,8 +50,8 @@ function pagina({ ruta, titulo, descripcion, h1, lead, cuerpo, migas = [] }) {
   <meta property="og:url" content="${canon}">
   <meta property="og:locale" content="es_ES">
   <link rel="preload" href="/assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.css">
-  <link rel="stylesheet" href="/assets/concursos.css">
+  <link rel="stylesheet" href="/assets/styles.css?v=20261216">
+  <link rel="stylesheet" href="/assets/concursos.css?v=20261216">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
 <body>

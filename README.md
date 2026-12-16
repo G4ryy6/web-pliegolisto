@@ -11,3 +11,5 @@ Web estática de PliegoListo, publicada con GitHub Pages desde la rama `main` (c
 - Una carta puede enlazar `https://pliegolisto.es/?c=CODIGO` y el código se rellena solo.
 
 Para verla en local: `python3 -m http.server` y abrir http://localhost:8000.
+
+**Caché:** los enlaces a `styles.css`, `concursos.css` y `main.js` llevan `?v=AAAAMMDD`. Al cambiar alguno de esos archivos, sube ese número en todas las páginas y en `tools/concursos/generar.js`, para que los navegadores no sigan usando la versión vieja.
