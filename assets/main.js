@@ -8,6 +8,9 @@ const WEB3FORMS_KEY = '24df0461-f2f0-4568-a542-40cf03568664';
 const PAGOS = {
   alertas: '',
   pro: '',
+  // Subvenciones (19 €) y Pack Alertas + Subvenciones (39 €), en /subvenciones.html
+  subvenciones: '',
+  pack: '',
 };
 // Portal de clientes de Stripe (facturas, tarjeta y bajas): https://billing.stripe.com/p/login/...
 const PORTAL = '';
@@ -23,8 +26,8 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 // Los botones de precios eligen la opción del formulario
 document.querySelectorAll('[data-plan]').forEach((a) => a.addEventListener('click', () => {
   const sel = document.getElementById('interes');
-  const map = { 'Alertas': 'Plan Alertas', 'Pro': 'Plan Pro', 'Oferta preparada': 'Oferta preparada' };
-  sel.value = map[a.dataset.plan] || 'Informe gratis';
+  const map = { 'Alertas': 'Plan Alertas', 'Pro': 'Plan Pro', 'Oferta preparada': 'Oferta preparada', 'Subvenciones': 'Plan Subvenciones', 'Pack': 'Pack Subvenciones + Concursos' };
+  sel.value = map[a.dataset.plan] || sel.options[0].value;
 }));
 
 // Si hay enlace de pago, el botón del plan va directo a Stripe
@@ -45,7 +48,7 @@ document.querySelectorAll('[data-portal]').forEach((a) => {
 
 // Código de la carta por URL: pliegolisto.es/?c=B12345678
 const codigo = new URLSearchParams(location.search).get('c');
-if (codigo) document.getElementById('codigo').value = codigo.slice(0, 20);
+if (codigo && document.getElementById('codigo')) document.getElementById('codigo').value = codigo.slice(0, 20);
 
 const form = document.getElementById('form');
 const msg = document.getElementById('msg');

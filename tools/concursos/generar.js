@@ -249,7 +249,7 @@ ${bloques(abiertos, [], ahora, {}, 'Ahora mismo no hay concursos abiertos. Vuelv
   await writeFile(new URL('data/paginas.json', RAIZ), JSON.stringify(registro, null, 1) + '\n');
 
   // Sitemap
-  const urls = [{ loc: '/', prio: '1.0' }, { loc: '/concursos/', prio: '0.9', freq: 'daily' }];
+  const urls = [{ loc: '/', prio: '1.0' }, { loc: '/subvenciones.html', prio: '0.9' }, { loc: '/concursos/', prio: '0.9', freq: 'daily' }];
   for (const [s] of munis) urls.push({ loc: `/concursos/municipio/${s}/`, prio: '0.7', freq: 'daily' });
   for (const s of secs) urls.push({ loc: `/concursos/sector/${s.id}/`, prio: '0.7', freq: 'daily' });
   for (const s of generadas) urls.push({ loc: `/concursos/semana/${s}/`, prio: '0.6', freq: s === semActual ? 'daily' : 'monthly' });
