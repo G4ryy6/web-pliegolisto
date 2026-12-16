@@ -77,7 +77,10 @@ ${cuerpo}
         <h2>¿Quieres recibir solo los que encajan con tu empresa?</h2>
         <p>Cada mañana revisamos todos los concursos de los ayuntamientos de Castellón y te avisamos solo de los de tu actividad, con el pliego resumido en una página. Si decides presentarte, te dejamos la oferta lista para firmar.</p>
       </div>
-      <a class="btn" href="/#informe">Pedir informe gratis</a>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn" href="/#informe">Pedir informe gratis</a>
+        <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.6)" href="/boletin.html">Boletín semanal gratis</a>
+      </div>
     </aside>
     <p class="cz-fuente">Fuente: Plataforma de Contratación del Sector Público (datos abiertos). Los enlaces llevan al anuncio oficial, que es el que manda: comprueba siempre plazos y requisitos en el pliego.</p>
   </main>
@@ -86,6 +89,7 @@ ${cuerpo}
       <a class="logo" href="/"><img src="/assets/favicon.svg" alt=""><span>Pliego<b>Listo</b></span></a>
       <nav>
         <a href="/concursos/">Concursos abiertos</a>
+        <a href="/boletin.html">Boletín semanal gratis</a>
         <a href="mailto:hola@pliegolisto.es">hola@pliegolisto.es</a>
         <a href="/aviso-legal.html">Aviso legal</a>
         <a href="/privacidad.html">Privacidad</a>
@@ -249,7 +253,7 @@ ${bloques(abiertos, [], ahora, {}, 'Ahora mismo no hay concursos abiertos. Vuelv
   await writeFile(new URL('data/paginas.json', RAIZ), JSON.stringify(registro, null, 1) + '\n');
 
   // Sitemap
-  const urls = [{ loc: '/', prio: '1.0' }, { loc: '/subvenciones.html', prio: '0.9' }, { loc: '/concursos/', prio: '0.9', freq: 'daily' }];
+  const urls = [{ loc: '/', prio: '1.0' }, { loc: '/subvenciones.html', prio: '0.9' }, { loc: '/boletin.html', prio: '0.7' }, { loc: '/concursos/', prio: '0.9', freq: 'daily' }];
   for (const [s] of munis) urls.push({ loc: `/concursos/municipio/${s}/`, prio: '0.7', freq: 'daily' });
   for (const s of secs) urls.push({ loc: `/concursos/sector/${s.id}/`, prio: '0.7', freq: 'daily' });
   for (const s of generadas) urls.push({ loc: `/concursos/semana/${s}/`, prio: '0.6', freq: s === semActual ? 'daily' : 'monthly' });
