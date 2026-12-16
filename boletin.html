@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boletín semanal gratis · Concursos de Castellón y subvenciones | PliegoListo</title>
+  <meta name="description" content="Cada lunes, gratis en tu correo: los concursos públicos nuevos de los ayuntamientos de Castellón y las subvenciones abiertas para pymes y autónomos. Te das de baja cuando quieras.">
+  <link rel="canonical" href="https://pliegolisto.es/boletin.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boletín semanal gratis de PliegoListo">
+  <meta property="og:description" content="Concursos de Castellón y subvenciones abiertas, cada lunes en tu correo.">
+  <meta property="og:url" content="https://pliegolisto.es/boletin.html">
+  <meta property="og:locale" content="es_ES">
+  <link rel="preload" href="/assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="glow"></div>
+
+  <header class="top">
+    <div class="wrap nav">
+      <a class="logo" href="/"><img src="/assets/favicon.svg" alt=""><span>Pliego<b>Listo</b></span></a>
+      <ul>
+        <li><a href="/concursos/">Concursos abiertos</a></li>
+        <li><a href="/">Alertas de concursos</a></li>
+        <li><a href="/subvenciones.html">Subvenciones</a></li>
+      </ul>
+      <a class="btn small" href="/#informe">Informe gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="informe">
+      <div class="wrap">
+        <div class="form-box reveal">
+          <div>
+            <span class="kicker">Boletín semanal · Gratis</span>
+            <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 14px">Lo nuevo en concursos y subvenciones, cada lunes en tu correo</h1>
+            <p class="sub" style="margin-bottom:0">Un solo correo a la semana con lo que se ha abierto. Elige qué te interesa.</p>
+            <ul class="perks">
+              <li><b>Concursos:</b> los nuevos de los ayuntamientos de la provincia de Castellón, con importe y plazo</li>
+              <li><b>Subvenciones:</b> las convocatorias abiertas para pymes y autónomos de la Comunitat Valenciana y estatales</li>
+              <li>Sin coste y sin compromiso. Te das de baja con un clic en cualquier correo</li>
+            </ul>
+          </div>
+          <form id="form" novalidate data-asunto="Alta en el boletín" data-ok="¡Listo! Te llegará el próximo lunes. Si no lo ves, mira en la carpeta de correo no deseado." data-error="Escribe un correo válido para apuntarte.">
+            <div class="full">
+              <label for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="full">
+              <label for="empresa">Empresa o actividad <span>(opcional, para afinar)</span></label>
+              <input id="empresa" name="Empresa" autocomplete="organization" placeholder="Ej.: reformas, jardinería, asesoría">
+            </div>
+            <label class="consent full">
+              <input type="checkbox" name="Concursos" value="Concursos" checked>
+              <span>Concursos públicos de Castellón</span>
+            </label>
+            <label class="consent full">
+              <input type="checkbox" name="Subvenciones" value="Subvenciones" checked>
+              <span>Subvenciones para pymes y autónomos</span>
+            </label>
+            <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="consent full">
+              <input type="checkbox" id="acepto" required>
+              <span>Quiero recibir el boletín de PliegoListo por correo, que puede incluir información sobre nuestros servicios. He leído la <a href="/privacidad.html" target="_blank">política de privacidad</a>.</span>
+            </label>
+            <div class="full"><button class="btn" type="submit" style="width:100%">Apuntarme gratis</button></div>
+            <p class="full legal-note">Responsable: PliegoListo (titular en el <a href="/aviso-legal.html">aviso legal</a>). Finalidad: enviarte el boletín semanal. Base: tu consentimiento, que puedes retirar en cualquier correo o escribiendo a hola@pliegolisto.es. Destinatarios: nuestros proveedores de formulario y correo, sin cesiones a terceros. Más información en la <a href="/privacidad.html">política de privacidad</a>.</p>
+            <div class="msg" id="msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="logo" href="/"><img src="/assets/favicon.svg" alt=""><span>Pliego<b>Listo</b></span></a>
+      <nav>
+        <a href="/">Concursos de ayuntamientos</a>
+        <a href="/boletin.html">Boletín semanal gratis</a>
+        <a href="mailto:hola@pliegolisto.es">hola@pliegolisto.es</a>
+        <a href="/aviso-legal.html">Aviso legal</a>
+        <a href="/privacidad.html">Privacidad</a>
+        <a href="/condiciones.html">Condiciones</a>
+        <a href="#" data-portal hidden>Área de cliente</a>
+      </nav>
+      <span>© <span id="year">2026</span> PliegoListo</span>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js" defer></script>
+</body>
+</html>

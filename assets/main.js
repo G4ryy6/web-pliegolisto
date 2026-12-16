@@ -59,7 +59,7 @@ form.addEventListener('submit', async (ev) => {
   msg.className = 'msg'; msg.textContent = '';
   if (!form.checkValidity()) {
     show('err', document.getElementById('acepto').checked
-      ? 'Revisa los campos: empresa, correo y actividad son obligatorios.'
+      ? (form.dataset.error || 'Revisa los campos: empresa, correo y actividad son obligatorios.')
       : 'Para enviarlo tienes que aceptar la política de privacidad.');
     return;
   }
@@ -67,6 +67,7 @@ form.addEventListener('submit', async (ev) => {
   if (data._honey) return; // robot
   delete data._honey;
   const btn = form.querySelector('button[type=submit]');
+  const textoBoton = btn.textContent;
   btn.disabled = true; btn.classList.add('loading'); btn.textContent = 'Enviando';
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 12000);
@@ -77,7 +78,9 @@ form.addEventListener('submit', async (ev) => {
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         access_key: WEB3FORMS_KEY,
-        subject: `Nueva solicitud web: ${data.Empresa} (${data['Interés']})`,
+        subject: form.dataset.asunto
+          ? `${form.dataset.asunto}: ${data.email} (${[data.Concursos, data.Subvenciones].filter(Boolean).join(' + ')})`
+          : `Nueva solicitud web: ${data.Empresa} (${data['Interés']})${data['Boletín'] ? ' + boletín' : ''}`,
         from_name: 'Web PliegoListo',
         replyto: data.email,
         ...data,
@@ -86,12 +89,12 @@ form.addEventListener('submit', async (ev) => {
     const j = await r.json().catch(() => ({}));
     if (!r.ok || !j.success) throw new Error(j.message || r.status);
     form.reset();
-    show('ok', '¡Recibido! Te escribimos en menos de 24 horas laborables.');
+    show('ok', form.dataset.ok || '¡Recibido! Te escribimos en menos de 24 horas laborables.');
   } catch (e) {
     show('err', `No se ha podido enviar. Escríbenos a ${DESTINO} y te respondemos igual.`);
   } finally {
     clearTimeout(timer);
-    btn.disabled = false; btn.classList.remove('loading'); btn.textContent = 'Quiero mi informe gratis';
+    btn.disabled = false; btn.classList.remove('loading'); btn.textContent = textoBoton;
   }
 });
 
