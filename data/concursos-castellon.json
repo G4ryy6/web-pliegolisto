@@ -152,29 +152,6 @@
    "actualizado": "2026-11-30T10:57:10.520+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292291": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292291",
-   "expediente": "323/2026",
-   "titulo": "El objeto del contrato es el suministro, transporte, descarga, montaje e instalación de MOBILIARIO DESTINADO A DIFERENTES DEPENDENCIAS Y ESPACIOS MUNICIPALES DEL AYUNTAMIENTO DE AZUÉBAR, de acuerdo con el Pliego de Prescripciones Técnicas. Se divide en dos lotes: LOTE 1 Mobiliario general LOTE 2 Mobiliario infantil",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kCUOZ%2B7SIEXIGlsa0Wad%2Bw%3D%3D",
-   "organo": "Alcaldía del Ayuntamiento de Azuébar",
-   "municipio": "Azuébar",
-   "tipo": "Suministros",
-   "cpv": [
-    "39130000",
-    "39121200",
-    "39113000"
-   ],
-   "importeSinIva": 36192,
-   "plazo": {
-    "fecha": "2026-09-17",
-    "hora": "00:00"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-02",
-   "actualizado": "2026-12-01T13:52:29.782+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187",
    "expediente": "222/2026",
@@ -5190,6 +5167,6 @@
   }
  },
  "leidoHasta": "2026-12-14T20:09:30.324+01:00",
- "generado": "2026-12-15T21:22:20.098Z",
+ "generado": "2026-12-16T16:03:45.864Z",
  "relleno": true
 }
