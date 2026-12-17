@@ -549,30 +549,6 @@
    "actualizado": "2026-11-24T13:34:52.075+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496974": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496974",
-   "expediente": "163/2026",
-   "titulo": "Ejecucion de las obras definidas en el proyecto conservación de la torre 3 y excavación arqueológica del entorno de la muralla del recinto superior del Castillo de Portell de Morella",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sOTshav9qdfL1rX3q%2FMAPA%3D%3D",
-   "organo": "Alcaldía del Ayuntamiento de Portell de Morella",
-   "municipio": "Portell de Morella",
-   "tipo": "Obras",
-   "cpv": [
-    "45262522",
-    "45100000",
-    "45212314",
-    "71351914"
-   ],
-   "importeSinIva": 132897.85,
-   "plazo": {
-    "fecha": "2026-09-17",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-08-28",
-   "actualizado": "2026-12-11T19:15:47.752+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497215": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497215",
    "expediente": "19347/2026",
@@ -593,27 +569,6 @@
    "estado": "ADJ",
    "publicado": "2026-08-30",
    "actualizado": "2026-12-02T11:25:41.814+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497316": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497316",
-   "expediente": "JGL-OBR/2026000044",
-   "titulo": "Construcción de 204 nichos y 6 fosas cuádruples en el Cementerio Municipal (PLAN IMPULSA)",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y%2BZ%2FyqzIbqFrhBlEHQFSKA%3D%3D",
-   "organo": "Junta de Gobierno del Ayuntamiento de La Vall d'Uixó",
-   "municipio": "La Vall d'Uixó",
-   "tipo": "Obras",
-   "cpv": [
-    "45210000"
-   ],
-   "importeSinIva": 162420.98,
-   "plazo": {
-    "fecha": "2026-09-17",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-08-28",
-   "actualizado": "2026-11-11T10:05:12.286+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498679": {
@@ -5167,6 +5122,6 @@
   }
  },
  "leidoHasta": "2026-12-14T20:09:30.324+01:00",
- "generado": "2026-12-16T22:49:28.368Z",
+ "generado": "2026-12-17T07:42:11.859Z",
  "relleno": true
 }
