@@ -152,28 +152,6 @@
    "actualizado": "2026-11-30T10:57:10.520+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317187",
-   "expediente": "222/2026",
-   "titulo": "Conservación, mantenimiento, limpieza y suministro de vegetales y materiales de los parques y jardines del término municipal de Moncofa",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kVSoWerdn9wQyBAnWzHfCg%3D%3D",
-   "organo": "Pleno del Ayuntamiento de Moncofa",
-   "municipio": "Moncofa",
-   "tipo": "Servicios",
-   "cpv": [
-    "77310000",
-    "77311000"
-   ],
-   "importeSinIva": 846516.51,
-   "plazo": {
-    "fecha": "2026-09-21",
-    "hora": "13:00"
-   },
-   "estado": "RES",
-   "publicado": "2026-08-18",
-   "actualizado": "2026-12-03T09:45:07.994+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527",
    "expediente": "25/2026",
@@ -525,28 +503,6 @@
    "estado": "RES",
    "publicado": "2026-09-18",
    "actualizado": "2026-11-27T11:04:40.233+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496698": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20496698",
-   "expediente": "27/2026",
-   "titulo": "El contrato tendrá por objeto la ejecución de las obras DE CONSTRUCCIÓN DE LA ESTACIÓN INTERMODAL DE AUTOBUSES DE BENICARLÓ , de conformidad con lo dispuesto en el presente pliego y en el proyecto aprobado por la Junta de Gobierno local de fecha 17 de agosto de 2026, redactado por los Servicios Técnicos Municipales, documentos todos ellos que revisten carácter contractual.",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YKbwx2ZefzAtm4eBPtV6eQ%3D%3D",
-   "organo": "Concejal delegado de Contratación, Patrimonio, Secretaria General, Servicios Lingüísticos, Servicios Informáticos, Administración Electrónica, Transparencia, Participación Ciudadana y Atención a la Ciudadanía del Ayuntamiento de Benicarló",
-   "municipio": "Benicarló",
-   "tipo": "Obras",
-   "cpv": [
-    "45000000",
-    "45213311"
-   ],
-   "importeSinIva": 1558461.68,
-   "plazo": {
-    "fecha": "2026-09-21",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-01",
-   "actualizado": "2026-11-24T13:34:52.075+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497215": {
@@ -5122,6 +5078,6 @@
   }
  },
  "leidoHasta": "2026-12-14T20:09:30.324+01:00",
- "generado": "2026-12-20T10:54:23.486Z",
+ "generado": "2026-12-21T06:11:39.487Z",
  "relleno": true
 }
