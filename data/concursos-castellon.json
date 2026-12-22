@@ -176,29 +176,6 @@
    "actualizado": "2026-11-10T13:50:16.780+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20377030": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20377030",
-   "expediente": "D212/2026/15",
-   "titulo": "Programa de mentoría para apoyar la creación de nuevos negocios y facilitar el relevo generacional en el comercio local",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T3GYkE4xlKykU02jNGj1Fw%3D%3D",
-   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
-   "municipio": "Onda",
-   "tipo": "Servicios",
-   "cpv": [
-    "79000000",
-    "80000000",
-    "80500000"
-   ],
-   "importeSinIva": 142809.9,
-   "plazo": {
-    "fecha": "2026-09-22",
-    "hora": "14:00"
-   },
-   "estado": "EV",
-   "publicado": "2026-09-07",
-   "actualizado": "2026-11-25T10:50:08.966+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416258": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416258",
    "expediente": "18564/2026",
@@ -264,30 +241,6 @@
    "estado": "RES",
    "publicado": "2026-09-11",
    "actualizado": "2026-12-02T15:22:37.195+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416634": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416634",
-   "expediente": "119/2026",
-   "titulo": "Contrato de servicios de seguridad y vigilancia privada en el Palau de la Festa, así como en exteriores e inmuebles distintos del Palau de la Festa (con y sin arma)",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ebhOoeomt2IZDGvgaZEVxQ%3D%3D",
-   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
-   "municipio": "Castellón de la Plana",
-   "tipo": "Servicios",
-   "cpv": [
-    "79710000",
-    "79713000",
-    "79714000",
-    "98341140"
-   ],
-   "importeSinIva": 48896.6,
-   "plazo": {
-    "fecha": "2026-09-22",
-    "hora": "23:59"
-   },
-   "estado": "EV",
-   "publicado": "2026-09-07",
-   "actualizado": "2026-12-10T08:26:25.948+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417895": {
@@ -547,30 +500,6 @@
    "estado": "RES",
    "publicado": "2026-09-08",
    "actualizado": "2026-12-14T11:45:25.860+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498711": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20498711",
-   "expediente": "2712/2026",
-   "titulo": "Servicio de prevención de riesgos laborales",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z%2Bk5T5Z5f%2BZ70UvEyYJSGw%3D%3D",
-   "organo": "Alcaldía del Ayuntamiento de Cabanes",
-   "municipio": "Cabanes",
-   "tipo": "Servicios",
-   "cpv": [
-    "71317000",
-    "80550000",
-    "80560000",
-    "85140000"
-   ],
-   "importeSinIva": 8500,
-   "plazo": {
-    "fecha": "2026-09-22",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-08",
-   "actualizado": "2026-11-11T09:35:21.557+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499211": {
@@ -5078,6 +5007,6 @@
   }
  },
  "leidoHasta": "2026-12-14T20:09:30.324+01:00",
- "generado": "2026-12-21T06:11:39.487Z",
+ "generado": "2026-12-22T06:26:58.734Z",
  "relleno": true
 }
