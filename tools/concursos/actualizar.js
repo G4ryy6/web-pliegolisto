@@ -6,7 +6,8 @@ import { parseFeed } from './parse.js';
 import { esAyuntamiento, esCastellon, municipio, limite } from './comun.js';
 
 const FEEDS = [
-  'https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom',
+  // Desde el 14/12/2026 el feed estatal solo se actualiza en el dominio nuevo (el viejo quedó congelado).
+  'https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom',
   'https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom',
 ];
 const RUTA = new URL('../../data/concursos-castellon.json', import.meta.url);
