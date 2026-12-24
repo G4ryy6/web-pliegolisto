@@ -500,28 +500,6 @@
    "actualizado": "2026-11-25T13:12:21.540+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499458": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499458",
-   "expediente": "909/2026",
-   "titulo": "Obras de Adecuación de la C/ San José. Càlig",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uGkRxm3xKI0QyBAnWzHfCg%3D%3D",
-   "organo": "Alcaldía del Ayuntamiento de Càlig",
-   "municipio": "Càlig",
-   "tipo": "Obras",
-   "cpv": [
-    "45200000",
-    "45000000"
-   ],
-   "importeSinIva": 46478.42,
-   "plazo": {
-    "fecha": "2026-09-24",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-04",
-   "actualizado": "2026-11-06T13:42:49.295+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545306": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545306",
    "expediente": "113/2026",
@@ -4743,7 +4721,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-07",
-   "actualizado": "2026-12-07T21:03:58.382+01:00",
+   "actualizado": "2026-12-23T14:45:28.267+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098029": {
@@ -4983,9 +4961,51 @@
    "publicado": "2026-12-13",
    "actualizado": "2026-12-13T20:33:12.763+01:00",
    "visto": "2026-12-15"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193140": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193140",
+   "expediente": "519/2026",
+   "titulo": "El proyecto consiste consiste en realizar las obras de construcción de una nave almacén municipal. Sobre su cubierta plana transitable se instalará una pista de pádel reglamentaria con zona peatonal perimetral y acceso exterior mediante pasarela metálica desde la pista de baile adyacente.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TS9rz%2BcYUwfyoM4us5k4vw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Fuentes de Ayódar",
+   "municipio": "Fuentes de Ayódar",
+   "tipo": "Obras",
+   "cpv": [
+    "45200000"
+   ],
+   "importeSinIva": 135537.18,
+   "plazo": {
+    "fecha": "2027-01-12",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-23",
+   "actualizado": "2026-12-23T17:28:27.047+01:00",
+   "visto": "2026-12-24"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193259": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193259",
+   "expediente": "119428/2026",
+   "titulo": "Obras de mejora de juegos infantiles en Grupo Virgen del Carmen. Presupuestos participativos 2026-2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ii4hkCmYGDd70UvEyYJSGw%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Obras",
+   "cpv": [
+    "45233293"
+   ],
+   "importeSinIva": 111797.72,
+   "plazo": {
+    "fecha": "2027-01-18",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-23",
+   "actualizado": "2026-12-23T14:39:49.940+01:00",
+   "visto": "2026-12-24"
   }
  },
  "leidoHasta": "2026-12-14T19:00:00.000+01:00",
- "generado": "2026-12-23T12:25:55.155Z",
+ "generado": "2026-12-24T06:13:11.435Z",
  "relleno": true
 }
