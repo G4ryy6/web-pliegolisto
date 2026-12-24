@@ -71,6 +71,7 @@ async function main() {
   console.log(`Leyendo entradas actualizadas desde ${desde.toISOString()}`);
 
   let nuevos = 0, cambiados = 0, errores = 0, maxActualizado = estado.leidoHasta;
+  let principalOk = false;
   const vistos = new Set();
   for (const feed of FEEDS) {
     let url = feed, paginas = 0;
@@ -95,9 +96,11 @@ async function main() {
         }
         if (paginas % 5 === 0) console.log(`  ${paginas} páginas, ${nuevos} nuevos (hasta ${pag.licitaciones.at(-1)?.actualizado})`);
         if (todasAntiguas) break;
-        url = pag.siguiente;
+        // Los enlaces "next" aún apuntan al dominio viejo, que no responde: usar el del feed.
+        url = pag.siguiente && pag.siguiente.replace(/^https?:\/\/[^/]+/, new URL(feed).origin);
       }
       console.log(`${feed.split('/').pop()}: ${paginas} páginas leídas`);
+      if (feed === FEEDS[0]) principalOk = true;
     } catch (e) {
       errores++;
       console.error(`Error en ${feed}: ${e.message}`);
@@ -113,7 +116,8 @@ async function main() {
   }
 
   if (relleno || dias >= 30) estado.relleno = true;
-  estado.leidoHasta = maxActualizado;
+  // Si el feed estatal no se leyó entero, no avanzar: mañana se vuelve a leer desde el mismo punto.
+  if (principalOk) estado.leidoHasta = maxActualizado;
   estado.generado = ahora.toISOString();
   estado.concursos = Object.fromEntries(Object.entries(estado.concursos).sort(([a], [b]) => a.localeCompare(b)));
   await writeFile(RUTA, JSON.stringify(estado, null, 1) + '\n');
