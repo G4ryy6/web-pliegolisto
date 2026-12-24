@@ -24,7 +24,7 @@ async function descargar(url, intentos = 4) {
     try {
       const res = await fetch(url, {
         headers: { 'User-Agent': 'PliegoListo/1.0 (+https://pliegolisto.es)' },
-        signal: AbortSignal.timeout(180000),
+        signal: AbortSignal.timeout(600000),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.text();
