@@ -1326,9 +1326,9 @@
     "fecha": "2026-10-21",
     "hora": "23:59"
    },
-   "estado": "ADJ",
+   "estado": "RES",
    "publicado": "2026-10-06",
-   "actualizado": "2026-11-26T14:09:07.150+01:00",
+   "actualizado": "2026-12-24T11:35:19.196+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20676687": {
@@ -2468,27 +2468,6 @@
    "estado": "PUB",
    "publicado": "2026-11-06",
    "actualizado": "2026-11-06T09:37:26.433+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854573": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854573",
-   "expediente": "2555/2026",
-   "titulo": "Servicio de soporte, mantenimiento y actualización de la página web del polígono industrial El Campaner",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tp22lG5vBX%2Bzz8fXU2i3eQ%3D%3D",
-   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
-   "municipio": "Alcalà de Xivert",
-   "tipo": "Servicios",
-   "cpv": [
-    "72267000"
-   ],
-   "importeSinIva": 1000,
-   "plazo": {
-    "fecha": "2026-09-25",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-11-06",
-   "actualizado": "2026-11-06T09:31:57.404+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854689": {
@@ -5730,7 +5709,7 @@
    "visto": "2026-12-24"
   }
  },
- "leidoHasta": "2026-12-23T20:12:48.464+01:00",
- "generado": "2026-12-24T13:01:57.494Z",
+ "leidoHasta": "2026-12-24T19:59:25.909+01:00",
+ "generado": "2026-12-25T06:12:07.073Z",
  "relleno": true
 }
