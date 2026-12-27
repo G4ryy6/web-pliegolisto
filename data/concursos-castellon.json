@@ -152,6 +152,23 @@
    "actualizado": "2026-11-30T10:57:10.520+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18773211": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18773211",
+   "expediente": "C190/25G10618/2025",
+   "titulo": "Suministro de gas natural para los inmuebles e instalaciones municipales",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6F5TfX%2Fx6g6TylGzYmBF9Q%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Borriana",
+   "municipio": "Borriana",
+   "tipo": "Suministros",
+   "cpv": [
+    "09123000"
+   ],
+   "importeSinIva": 99173.55,
+   "estado": "RES",
+   "publicado": "2026-12-26",
+   "actualizado": "2026-12-26T09:55:31.423+01:00",
+   "visto": "2026-12-27"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20356527",
    "expediente": "25/2026",
@@ -5707,9 +5724,31 @@
    "publicado": "2026-12-22",
    "actualizado": "2026-12-22T13:27:20.909+01:00",
    "visto": "2026-12-24"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21206636": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21206636",
+   "expediente": "321/2026",
+   "titulo": "Plan cerámico Regeneración Urbana-CRU IX. Obras \"La Bassa de Dalt\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HkqpHr93v%2B%2FI8aL3PRS10Q%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Argelita",
+   "municipio": "Argelita",
+   "tipo": "Obras",
+   "cpv": [
+    "45200000",
+    "45000000"
+   ],
+   "importeSinIva": 247933.88,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-26",
+   "actualizado": "2026-12-26T19:28:07.165+01:00",
+   "visto": "2026-12-27"
   }
  },
- "leidoHasta": "2026-12-25T19:44:42.972+01:00",
- "generado": "2026-12-26T11:45:16.684Z",
+ "leidoHasta": "2026-12-26T19:59:57.807+01:00",
+ "generado": "2026-12-27T06:12:09.879Z",
  "relleno": true
 }
