@@ -261,27 +261,6 @@
    "actualizado": "2026-11-30T09:26:52.653+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427148": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20427148",
-   "expediente": "E1/2026/2",
-   "titulo": "El objeto del contrato es la concesión demanial de uso privativo del Área de servicios de autocaravanas de Onda",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pJvLDCavtLuGCFcHcNGIlQ%3D%3D",
-   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
-   "municipio": "Onda",
-   "tipo": "Patrimonial",
-   "cpv": [
-    "55221000",
-    "98351000"
-   ],
-   "plazo": {
-    "fecha": "2026-09-30",
-    "hora": "14:00"
-   },
-   "estado": "EV",
-   "publicado": "2026-09-15",
-   "actualizado": "2026-11-30T08:02:21.981+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693",
    "expediente": "D212/2026/10",
@@ -5737,6 +5716,6 @@
   }
  },
  "leidoHasta": "2026-12-28T20:03:00.665+01:00",
- "generado": "2026-12-29T06:12:16.984Z",
+ "generado": "2026-12-29T13:39:29.924Z",
  "relleno": true
 }
