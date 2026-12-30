@@ -1323,9 +1323,9 @@
     "fecha": "2026-10-29",
     "hora": "23:59"
    },
-   "estado": "ADJ",
+   "estado": "RES",
    "publicado": "2026-10-14",
-   "actualizado": "2026-12-03T14:42:15.555+01:00",
+   "actualizado": "2026-12-29T12:50:53.075+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697695": {
@@ -1529,7 +1529,7 @@
    },
    "estado": "EV",
    "publicado": "2026-10-18",
-   "actualizado": "2026-12-22T08:24:59.374+01:00",
+   "actualizado": "2026-12-29T09:04:23.606+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20744108": {
@@ -3481,7 +3481,7 @@
    },
    "estado": "EV",
    "publicado": "2026-11-22",
-   "actualizado": "2026-12-18T15:05:32.289+01:00",
+   "actualizado": "2026-12-29T10:16:43.504+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007944": {
@@ -3988,9 +3988,9 @@
     "fecha": "2026-12-28",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-11-29",
-   "actualizado": "2026-12-23T13:48:40.567+01:00",
+   "actualizado": "2026-12-29T08:44:09.611+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027443": {
@@ -4170,7 +4170,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-01",
-   "actualizado": "2026-12-14T14:08:34.724+01:00",
+   "actualizado": "2026-12-29T10:25:15.871+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21044581": {
@@ -4435,7 +4435,7 @@
    },
    "estado": "EV",
    "publicado": "2026-12-04",
-   "actualizado": "2026-12-22T08:21:41.374+01:00",
+   "actualizado": "2026-12-29T08:55:28.252+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062303": {
@@ -4696,9 +4696,9 @@
     "fecha": "2026-12-28",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-12-11",
-   "actualizado": "2026-12-11T12:47:19.141+01:00",
+   "actualizado": "2026-12-29T07:41:49.478+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105490": {
@@ -5020,9 +5020,9 @@
     "fecha": "2026-12-25",
     "hora": "14:00"
    },
-   "estado": "EV",
+   "estado": "RES",
    "publicado": "2026-12-18",
-   "actualizado": "2026-12-18T13:30:52.055+01:00",
+   "actualizado": "2026-12-29T08:44:01.087+01:00",
    "visto": "2026-12-24"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21166524": {
@@ -5503,8 +5503,8 @@
    "tipo": "Servicios",
    "cpv": [
     "92000000",
-    "92331210",
-    "85312110"
+    "85312110",
+    "92331210"
    ],
    "importeSinIva": 447023,
    "plazo": {
@@ -5513,7 +5513,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-23",
-   "actualizado": "2026-12-23T10:12:19.138+01:00",
+   "actualizado": "2026-12-29T10:51:35.129+01:00",
    "visto": "2026-12-24"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193794": {
@@ -5615,7 +5615,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-26",
-   "actualizado": "2026-12-26T19:28:07.165+01:00",
+   "actualizado": "2026-12-29T13:53:53.389+01:00",
    "visto": "2026-12-27"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21208191": {
@@ -5713,9 +5713,118 @@
    "publicado": "2026-12-28",
    "actualizado": "2026-12-28T08:50:28.885+01:00",
    "visto": "2026-12-29"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222641": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222641",
+   "expediente": "448/2026",
+   "titulo": "El contrato tiene por objeto la ejecución de las obras para la recuperación y consolidación de la Torre de Chóvar, todo ello de conformidad con lo establecido en los pliegos y en el proyecto básico y de ejecución.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u2HvFzZ8Stl4zIRvjBVCSw%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Chóvar",
+   "municipio": "Chóvar",
+   "tipo": "Obras",
+   "cpv": [
+    "45454100",
+    "45212350",
+    "45112400"
+   ],
+   "importeSinIva": 141591.61,
+   "plazo": {
+    "fecha": "2027-01-28",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-29T14:51:18.316+01:00",
+   "visto": "2026-12-30"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222771": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222771",
+   "expediente": "7546/2026",
+   "titulo": "Suministro de hormigón para mantenimiento de caminos del término municipal de l'Alcora.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Wc3XIBE4GVdWhbmkna2nXQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de L'Alcora",
+   "municipio": "L'Alcora",
+   "tipo": "Suministros",
+   "cpv": [
+    "44110000",
+    "44114000"
+   ],
+   "importeSinIva": 40000,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "13:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-29T13:25:58.657+01:00",
+   "visto": "2026-12-30"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222854": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222854",
+   "expediente": "1350/2026",
+   "titulo": "Contrato de obras del proyecto de reurbanización de la calle Nueva, Desamparados, Sopeña y Doctor Cajal de Segorbe",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HRPnflnWLjeOUi78BmzhOQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Obras",
+   "cpv": [
+    "45233140"
+   ],
+   "importeSinIva": 79111.2,
+   "plazo": {
+    "fecha": "2026-12-17",
+    "hora": "23:59"
+   },
+   "estado": "ADJ",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-29T12:38:28.795+01:00",
+   "visto": "2026-12-30"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222864": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222864",
+   "expediente": "1219/2026",
+   "titulo": "Rehabilitación piscina municipal pequeña",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y4YoopR3er7jHF5qKI4aaw%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Les Coves de Vinromà",
+   "municipio": "Les Coves de Vinromà",
+   "tipo": "Obras",
+   "cpv": [
+    "45212212",
+    "45212200"
+   ],
+   "importeSinIva": 75078.19,
+   "plazo": {
+    "fecha": "2027-01-18",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-29T12:31:08.387+01:00",
+   "visto": "2026-12-30"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222944": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222944",
+   "expediente": "3469/2026",
+   "titulo": "servicio para la retirada de vehículos de la vía pública mediante grúa",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Bz8X1krcpIhVq4S9zvaQpQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Servicios",
+   "cpv": [
+    "50118110"
+   ],
+   "importeSinIva": 19950,
+   "plazo": {
+    "fecha": "2027-01-13",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-29",
+   "actualizado": "2026-12-29T11:28:10.060+01:00",
+   "visto": "2026-12-30"
   }
  },
- "leidoHasta": "2026-12-28T20:03:00.665+01:00",
- "generado": "2026-12-29T13:39:29.924Z",
+ "leidoHasta": "2026-12-29T20:06:01.636+01:00",
+ "generado": "2026-12-30T06:11:47.594Z",
  "relleno": true
 }
