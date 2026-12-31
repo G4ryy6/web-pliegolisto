@@ -261,29 +261,6 @@
    "actualizado": "2026-11-30T09:26:52.653+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434693",
-   "expediente": "D212/2026/10",
-   "titulo": "Dirección de obra, dirección de instalaciones, dirección de ejecución material, coordinación de seguridad y salud y seguimiento de control de calidad y de las obras de Construcción de edificio de viviendas en la calle Portal de Valencia",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X4kxxjZvFRh%2BF6L2uCfUWg%3D%3D",
-   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
-   "municipio": "Onda",
-   "tipo": "Servicios",
-   "cpv": [
-    "71240000",
-    "71317200",
-    "71247000"
-   ],
-   "importeSinIva": 51912.6,
-   "plazo": {
-    "fecha": "2026-10-01",
-    "hora": "14:00"
-   },
-   "estado": "EV",
-   "publicado": "2026-09-16",
-   "actualizado": "2026-11-24T10:33:28.024+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043",
    "expediente": "2584/2026",
@@ -992,9 +969,9 @@
     "fecha": "2026-10-23",
     "hora": "23:59"
    },
-   "estado": "ADJ",
+   "estado": "RES",
    "publicado": "2026-10-08",
-   "actualizado": "2026-12-23T13:51:39.317+01:00",
+   "actualizado": "2026-12-30T12:12:08.818+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657376": {
@@ -1062,9 +1039,9 @@
     "fecha": "2026-10-22",
     "hora": "14:00"
    },
-   "estado": "EV",
+   "estado": "ADJ",
    "publicado": "2026-10-07",
-   "actualizado": "2026-11-17T14:57:54.757+01:00",
+   "actualizado": "2026-12-30T09:25:55.058+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657896": {
@@ -1813,9 +1790,9 @@
     "fecha": "2026-11-17",
     "hora": "14:00"
    },
-   "estado": "ADJ",
+   "estado": "RES",
    "publicado": "2026-10-28",
-   "actualizado": "2026-12-11T11:20:45.677+01:00",
+   "actualizado": "2026-12-30T14:47:13.463+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806885": {
@@ -1899,9 +1876,9 @@
     "fecha": "2026-11-19",
     "hora": "23:59"
    },
-   "estado": "EV",
+   "estado": "ADJ",
    "publicado": "2026-11-03",
-   "actualizado": "2026-12-22T15:08:23.133+01:00",
+   "actualizado": "2026-12-30T12:46:22.750+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20827886": {
@@ -2678,7 +2655,7 @@
    },
    "estado": "EV",
    "publicado": "2026-11-11",
-   "actualizado": "2026-12-28T11:02:11.804+01:00",
+   "actualizado": "2026-12-30T09:33:23.252+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20896686": {
@@ -2835,7 +2812,7 @@
    },
    "estado": "EV",
    "publicado": "2026-11-13",
-   "actualizado": "2026-12-14T13:34:11.349+01:00",
+   "actualizado": "2026-12-30T10:22:18.010+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20905961": {
@@ -3689,9 +3666,9 @@
     "fecha": "2026-12-29",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-11-26",
-   "actualizado": "2026-12-14T14:14:00.264+01:00",
+   "actualizado": "2026-12-30T10:00:47.495+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008183": {
@@ -4371,7 +4348,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-04",
-   "actualizado": "2026-12-04T11:56:25.102+01:00",
+   "actualizado": "2026-12-30T14:59:26.160+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061987": {
@@ -4505,9 +4482,9 @@
     "fecha": "2026-12-11",
     "hora": "23:59"
    },
-   "estado": "ADJ",
+   "estado": "RES",
    "publicado": "2026-12-04",
-   "actualizado": "2026-12-22T10:02:02.165+01:00",
+   "actualizado": "2026-12-30T12:09:56.500+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077001": {
@@ -4547,9 +4524,9 @@
     "fecha": "2026-12-22",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-12-07",
-   "actualizado": "2026-12-07T09:46:24.805+01:00",
+   "actualizado": "2026-12-30T07:45:32.155+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088178": {
@@ -4654,9 +4631,9 @@
     "fecha": "2026-12-24",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-12-09",
-   "actualizado": "2026-12-09T08:21:49.344+01:00",
+   "actualizado": "2026-12-30T07:25:48.876+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088994": {
@@ -4869,9 +4846,9 @@
     "fecha": "2026-12-29",
     "hora": "23:59"
    },
-   "estado": "PUB",
+   "estado": "EV",
    "publicado": "2026-12-14",
-   "actualizado": "2026-12-14T09:44:20.093+01:00",
+   "actualizado": "2026-12-30T10:07:54.719+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111488": {
@@ -5724,8 +5701,8 @@
    "tipo": "Obras",
    "cpv": [
     "45454100",
-    "45212350",
-    "45112400"
+    "45112400",
+    "45212350"
    ],
    "importeSinIva": 141591.61,
    "plazo": {
@@ -5734,7 +5711,7 @@
    },
    "estado": "PUB",
    "publicado": "2026-12-29",
-   "actualizado": "2026-12-29T14:51:18.316+01:00",
+   "actualizado": "2026-12-30T13:38:53.647+01:00",
    "visto": "2026-12-30"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222771": {
@@ -5822,9 +5799,257 @@
    "publicado": "2026-12-29",
    "actualizado": "2026-12-29T11:28:10.060+01:00",
    "visto": "2026-12-30"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232483": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232483",
+   "expediente": "22/2026",
+   "titulo": "Reurbanización para la plaza del Ayuntamiento de Ain",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fz5EiqUnccqTylGzYmBF9Q%3D%3D",
+   "organo": "Pleno del Ayuntamiento de Aín",
+   "municipio": "Aín",
+   "tipo": "Obras",
+   "cpv": [
+    "45211360",
+    "45316100",
+    "45112700",
+    "45233262",
+    "45233200"
+   ],
+   "importeSinIva": 247933.88,
+   "plazo": {
+    "fecha": "2027-01-19",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T18:54:45.276+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232492": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232492",
+   "expediente": "3431/2026",
+   "titulo": "suministro de combustible del parque móvil, maquinaria y calefacción de los edificios municipales del Ayuntamiento de Alcalà de Xivert-Alcossebre",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eVioSW57QRiOUi78BmzhOQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
+   "municipio": "Alcalà de Xivert",
+   "tipo": "Suministros",
+   "cpv": [
+    "09132000",
+    "09134000"
+   ],
+   "importeSinIva": 32018.5,
+   "plazo": {
+    "fecha": "2027-01-14",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T17:57:20.735+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232548": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232548",
+   "expediente": "1827/2026",
+   "titulo": "Remodelación parques calles Maestrat y Oliveras. Obras de renovación de pavimentos y juegos conforme a proyecto",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MafmgZ4IYF7N3k3tjedSGw%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Vall d'Alba",
+   "municipio": "Vall d'Alba",
+   "tipo": "Obras",
+   "cpv": [
+    "45236290",
+    "37535200"
+   ],
+   "importeSinIva": 77731.05,
+   "plazo": {
+    "fecha": "2027-01-18",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T15:06:06.636+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232550": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232550",
+   "expediente": "1834/2026",
+   "titulo": "Adecuación campo de futbol II L'AVENC",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kuBqSH5CWRb10HRJw8TEnQ%3D%3D",
+   "organo": "Junta de Gobierno Local del Ayuntamiento de Vall d'Alba",
+   "municipio": "Vall d'Alba",
+   "tipo": "Obras",
+   "cpv": [
+    "45236119",
+    "39293400",
+    "45212290"
+   ],
+   "importeSinIva": 165289.26,
+   "plazo": {
+    "fecha": "2027-01-19",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T15:05:13.089+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232623": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232623",
+   "expediente": "637/2026",
+   "titulo": "Servicio de instalación, montaje y desmontaje de infraestructuras, producción y prestación de los servicios complementarios en espectáculos a celebrar en las fiestas de la Magdalena 2027",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6CA76uq9v43i0Kd8%2Brcp6w%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "71356000",
+    "45223800",
+    "92370000"
+   ],
+   "importeSinIva": 29000,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T13:57:14.617+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232681": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232681",
+   "expediente": "627/2026",
+   "titulo": "Contrato de suministros, en régimen de arrendamiento de sillas y mesas, incluyendo en el mismo el servicio de transporte, montaje y desmontaje de las mismas para las distintas celebraciones o actos festivos que tienen lugar en Castelló de la Plana y que están organizados o promovidos por el Patronato Municipal de Fiestas durante el ejercicio 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=048uSmInwBWHCIsjvJ3rhQ%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Suministros",
+   "cpv": [
+    "39112000",
+    "39151000",
+    "39121200"
+   ],
+   "importeSinIva": 31551,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T13:27:13.117+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232717": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232717",
+   "expediente": "1277/2026",
+   "titulo": "Contratación de los servicios técnicos necesarios para las obras de mejora y sustitución de las instalaciones y pavimentación del campo de futbol municipal de Atzeneta del Maestrat, incluido en el Pla +Esport",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8y5yIIa4faVt5r0ngvMetA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Atzeneta del Maestrat",
+   "municipio": "Atzeneta del Maestrat",
+   "tipo": "Servicios",
+   "cpv": [
+    "71240000",
+    "71520000",
+    "71317210"
+   ],
+   "importeSinIva": 25400.87,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "12:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T13:07:08.969+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232732": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232732",
+   "expediente": "3591/2026",
+   "titulo": "Suministro e instalación de señalización turística",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cKEH5FfUUJjCfVQHDepjGQ%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Cabanes",
+   "municipio": "Cabanes",
+   "tipo": "Suministros",
+   "cpv": [
+    "34928470"
+   ],
+   "importeSinIva": 42987.67,
+   "plazo": {
+    "fecha": "2027-01-15",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T12:58:59.719+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232764": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232764",
+   "expediente": "687/2026",
+   "titulo": "Servicio de alojamiento y manutención para participantes y organización en eventos a celebrar en las Fiestas de la Magdalena 2027.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Bebzd06uDUeFlFRHfEzEaw%3D%3D",
+   "organo": "Consejo Rector del Patronato Municipal de Fiestas del Ayuntamiento de Castellón",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "55100000",
+    "55110000"
+   ],
+   "importeSinIva": 99921.81,
+   "plazo": {
+    "fecha": "2027-01-14",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T12:45:21.936+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21233076": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21233076",
+   "expediente": "D212/2026/24",
+   "titulo": "Redacción de proyectos, redacción de estudio de seguridad y salud, dirección facultativa de obras e instalaciones y coordinación de seguridad y salud de las obras de rehabilitación integral de la Casa Abadía incorporando sistemas de climatización eficientes",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VciLiKvP0qIeC9GJQOEBkQ%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Onda",
+   "municipio": "Onda",
+   "tipo": "Servicios",
+   "cpv": [
+    "71240000",
+    "71247000",
+    "71317200"
+   ],
+   "importeSinIva": 91331.46,
+   "plazo": {
+    "fecha": "2027-01-18",
+    "hora": "14:00"
+   },
+   "estado": "PUB",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T08:38:27.644+01:00",
+   "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21233083": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21233083",
+   "expediente": "2629/2026",
+   "titulo": "Servicio de actuación musical de las agrupaciones de la Sociedad Musical de Segorbe",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fqK3E8Ibpim2gkLQ8TeYKA%3D%3D",
+   "organo": "Alcaldía del Ayuntamiento de Segorbe",
+   "municipio": "Segorbe",
+   "tipo": "Servicios",
+   "cpv": [
+    "92312130"
+   ],
+   "importeSinIva": 42000,
+   "plazo": {
+    "fecha": "2026-12-18",
+    "hora": "23:59"
+   },
+   "estado": "RES",
+   "publicado": "2026-12-30",
+   "actualizado": "2026-12-30T08:19:15.603+01:00",
+   "visto": "2026-12-31"
   }
  },
- "leidoHasta": "2026-12-29T20:06:01.636+01:00",
- "generado": "2026-12-30T12:55:16.478Z",
+ "leidoHasta": "2026-12-30T19:55:20.215+01:00",
+ "generado": "2026-12-31T06:11:52.431Z",
  "relleno": true
 }
