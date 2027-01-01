@@ -119,6 +119,27 @@
    "actualizado": "2026-11-09T14:55:59.068+01:00",
    "visto": "2026-12-15"
   },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17588055": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17588055",
+   "expediente": "22240/2023",
+   "titulo": "Servicio Público del transporte urbano en autobús en la ciudad de Castelló de la Plana",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=z%2BmnjlpLf9c2wEhQbcAqug%3D%3D",
+   "organo": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+   "municipio": "Castellón de la Plana",
+   "tipo": "Servicios",
+   "cpv": [
+    "60112000"
+   ],
+   "importeSinIva": 128402398.28,
+   "plazo": {
+    "fecha": "2027-02-12",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2025-07-02",
+   "actualizado": "2026-12-31T11:11:52.945+01:00",
+   "visto": "2027-01-01"
+  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507224": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18507224",
    "expediente": "2020/00003336K",
@@ -261,27 +282,6 @@
    "actualizado": "2026-11-30T09:26:52.653+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447043",
-   "expediente": "2584/2026",
-   "titulo": "Servicio de rutas turísticas guiadas y teatralizadas del Ayuntamiento de Alcalá de Xivert-Alcossebre",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zXR7HNUac46sNfRW6APEDw%3D%3D",
-   "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalà de Xivert",
-   "municipio": "Alcalà de Xivert",
-   "tipo": "Servicios",
-   "cpv": [
-    "63514000"
-   ],
-   "importeSinIva": 31800,
-   "plazo": {
-    "fecha": "2026-10-02",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-17",
-   "actualizado": "2026-11-20T09:45:41.087+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480156": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480156",
    "expediente": "2856/2026",
@@ -322,29 +322,6 @@
    "estado": "RES",
    "publicado": "2026-09-21",
    "actualizado": "2026-11-16T13:02:30.458+01:00",
-   "visto": "2026-12-15"
-  },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480984": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480984",
-   "expediente": "1201/2026",
-   "titulo": "Contrato basado para servicio recogida domiciliaria de residuos",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iLgvHsBAwlzVGIpKDxgsAQ%3D%3D",
-   "organo": "Pleno del Ayuntamiento de Sant Mateu",
-   "municipio": "Sant Mateu",
-   "tipo": "Servicios",
-   "cpv": [
-    "90511100",
-    "90511200",
-    "90511300"
-   ],
-   "importeSinIva": 780041.58,
-   "plazo": {
-    "fecha": "2026-10-02",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-09-18",
-   "actualizado": "2026-11-27T11:04:40.233+01:00",
    "visto": "2026-12-15"
   },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499211": {
@@ -3781,28 +3758,6 @@
    "actualizado": "2026-11-27T10:38:27.590+01:00",
    "visto": "2026-12-15"
   },
-  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008600": {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008600",
-   "expediente": "SUMIN/CONT2026000074 (75/2026/CNT)",
-   "titulo": "SDA de combustible (Categoría 7): para vehículos ayuntamiento de Almassora",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5mhrMoXM2ojmnwcj%2BxbdTg%3D%3D",
-   "organo": "Alcaldía del Ayuntamiento de Almassora",
-   "municipio": "Almassora",
-   "tipo": "Suministros",
-   "cpv": [
-    "44000000",
-    "09100000"
-   ],
-   "importeSinIva": 30000,
-   "plazo": {
-    "fecha": "2026-10-02",
-    "hora": "23:59"
-   },
-   "estado": "RES",
-   "publicado": "2026-11-26",
-   "actualizado": "2026-11-26T07:58:48.744+01:00",
-   "visto": "2026-12-15"
-  },
   "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008629": {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008629",
    "expediente": "1532/2026",
@@ -6049,7 +6004,7 @@
    "visto": "2026-12-31"
   }
  },
- "leidoHasta": "2026-12-30T19:55:20.215+01:00",
- "generado": "2026-12-31T13:13:39.266Z",
+ "leidoHasta": "2026-12-31T19:53:49.819+01:00",
+ "generado": "2027-01-01T06:12:08.370Z",
  "relleno": true
 }
