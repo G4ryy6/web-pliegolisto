@@ -6002,9 +6002,31 @@
    "publicado": "2026-12-30",
    "actualizado": "2026-12-30T08:19:15.603+01:00",
    "visto": "2026-12-31"
+  },
+  "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21242897": {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21242897",
+   "expediente": "2026/00019846N",
+   "titulo": "Suministros y servicios de la Fase 1 de la actualización de la infraestructura del Sistema Informático (SI)",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PN%2FZ9xwfdUq7JOCXkOhcDg%3D%3D",
+   "organo": "Alcaldia del Ayuntamiento de Vila-real",
+   "municipio": "Vila-real",
+   "tipo": "Suministros",
+   "cpv": [
+    "30200000",
+    "72600000"
+   ],
+   "importeSinIva": 380500,
+   "plazo": {
+    "fecha": "2027-01-29",
+    "hora": "23:59"
+   },
+   "estado": "PUB",
+   "publicado": "2027-01-01",
+   "actualizado": "2027-01-01T16:57:17.944+01:00",
+   "visto": "2027-01-02"
   }
  },
- "leidoHasta": "2026-12-31T19:53:49.819+01:00",
- "generado": "2027-01-01T13:44:52.673Z",
+ "leidoHasta": "2027-01-01T19:28:23.397+01:00",
+ "generado": "2027-01-02T06:11:49.390Z",
  "relleno": true
 }
